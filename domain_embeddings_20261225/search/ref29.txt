@@ -1,1 +1,0 @@
-{"title": "Merizo: a rapid and accurate protein domain segmentation method using invariant point attention", "doi": "10.1038/s41467-023-43934-4", "year": {"date-parts": [[2023, 12, 19]]}}

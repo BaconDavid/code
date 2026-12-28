@@ -1,1 +1,0 @@
-{"title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction", "doi": "10.1093/bioinformatics/btag948", "year": {"date-parts": [[2026, 12, 17]]}}

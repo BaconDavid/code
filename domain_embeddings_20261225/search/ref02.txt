@@ -1,1 +1,0 @@
-{"title": "Domain-aware enzyme classification via multiple instance learning", "doi": "10.1093/bioinformatics/btag804", "year": {"date-parts": [[2026, 10, 30]]}}

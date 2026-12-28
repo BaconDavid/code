@@ -1,2 +1,0 @@
-0e74c8af3ff4ac644f26be308e0fe6da6c75a4a52f0d3f05b0cbbdda27efc9ce  config.json
-5e93c230aa200876cb300377c8e22a141a7e2e316c6a3b962b2a78c4518535db  layer_27.safetensors

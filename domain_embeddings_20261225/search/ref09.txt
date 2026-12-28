@@ -1,1 +1,0 @@
-{"title": "CATHe2: Enhanced CATH superfamily detection using ProstT5 and structural alphabets", "doi": "10.1093/biomethods/bpaf080", "year": {"date-parts": [[2025, 11, 4]]}}

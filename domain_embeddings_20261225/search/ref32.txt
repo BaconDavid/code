@@ -1,1 +1,0 @@
-{"title": "CATH and TED in 2026: expansion in the number and diversity of CATH superfamilies", "doi": "10.1093/nar/gkag1208", "year": {"date-parts": [[2026, 11, 12]]}}

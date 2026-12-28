@@ -1,1 +1,0 @@
-{"title": "MZSGO: multimodal zero-shot protein function annotation via evolutionary signals and textual semantics", "doi": "10.1093/bioinformatics/btag168", "year": {"date-parts": [[2026, 4, 3]]}}

@@ -1,1 +1,0 @@
-{"title": "Automatically Defining Protein Words for Diverse Functional Predictions Based on Attention Analysis of a Protein Language Model", "doi": "10.1002/advs.202521970", "year": {"date-parts": [[2026, 2, 5]]}}

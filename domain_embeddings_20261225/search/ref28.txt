@@ -1,1 +1,0 @@
-{"title": "Foldclass and Merizo-search: scalable structural similarity search for single- and multi-domain proteins using geometric learning", "doi": "10.1093/bioinformatics/btaf277", "year": {"date-parts": [[2025, 5, 6]]}}

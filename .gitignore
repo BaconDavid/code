@@ -1,0 +1,65 @@
+# Local caches, logs and archives
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+logs/
+*.zip
+*.tgz
+*.gz
+
+# Datasets, model weights and numeric outputs
+*.csv
+*.tsv
+*.psv
+*.fa
+*.fasta
+*.nhx
+*.npy
+*.npz
+*.pt
+*.safetensors
+*.ris
+
+# Generated reports, checksums and run records
+REPORT.md
+REPORT.html
+SHA256SUMS
+*.sha256
+verified.txt
+versions.txt
+/PLM_coreset_v2/frozen*.txt
+/PLMView_ojEwiX/distribution.html
+/PLMView_ojEwiX/**/seqs.json
+/PLMView_ojEwiX/**/results/
+/PLMView_paper_demo/data/
+/PLMView_paper_demo/run/results/
+/PLMView_paper_demo/archive_summary.json
+/PLMView_paper_demo/I277_lesson.json
+
+# Keep configuration files read by the scripts in their original locations
+/SCOPe40_20261217/data/
+/SCOPe40_20261217/results/*
+!/SCOPe40_20261217/results/adaptive.json
+!/SCOPe40_20261217/results/groups.json
+!/SCOPe40_20261217/results/protocol.json
+!/SCOPe40_20261217/results/radius.json
+!/SCOPe40_20261217/results/select.json
+/SCOPe40_20261217/comparison.png
+/SCOPe40_ESMC600M_SAE/results/
+/SCOPe40_ESMC600M_SAE/weights/*
+!/SCOPe40_ESMC600M_SAE/weights/config.json
+/SCOPe40_ESMC600M_SAE/comparison.svg
+
+# Literature downloads, search records and generated pages
+/prior_art_2026-12-16/
+/domain_embeddings_20261225/search/
+/domain_embeddings_20261225/index.html
+/domain_embeddings_20261225/combined.json
+/SAE_family_literature_20261225/.get_sae/*
+!/SAE_family_literature_20261225/.get_sae/*.py
+/SAE_family_literature_20261225/search/
+/SAE_family_literature_20261225/local/
+/SAE_family_literature_20261225/SAE_family.html
+/SAE_family_literature_20261225/authors.json
+/SAE_family_literature_20261225/evidence.txt

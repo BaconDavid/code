@@ -1,1 +1,0 @@
-{"title": "AlphaFind v2: similarity search in AlphaFold DB and TED domains across structural contexts", "doi": "10.1093/nar/gkag372", "year": {"date-parts": [[2026, 4, 24]]}}

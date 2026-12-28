@@ -1,1 +1,0 @@
-{"title": "BERTDom: Protein Domain Boundary Prediction Using BERT", "doi": "10.31577/cai_2023_3_667", "year": {"date-parts": [[2023]]}}

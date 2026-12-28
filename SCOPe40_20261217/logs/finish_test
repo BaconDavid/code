@@ -1,4 +1,0 @@
-test method    k  Fhit   Fcov     W2  SFacc  familyAcc      lo    hi
-  HH90 4614  2672 0.8880 0.9105 0.9978     0.9314     NaN   NaN
-HH+PLM 4614  2674 0.8887 0.9053 0.9975     0.9328 -0.0068 0.008
-test macroGuard-HH90 0.04506528308071606 [0.03077764 0.06116198] 74 9 286
