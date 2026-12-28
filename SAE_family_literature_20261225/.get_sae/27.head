@@ -1,0 +1,32 @@
+Bioinformatics, 2026, 42(10), btag685
+https://doi.org/10.1093/bioinformatics/btag685
+Published: 19 September 2026
+
+Original Paper | Structural Bioinformatics
+
+Mechanistic interpretability of fine-tuned protein
+language models for nanobody thermostability
+prediction
+Taihei Murakami1,2, Yuki Hashidate1, Yasuhiro Matsunaga1,3,*,
+1
+
+Graduate School of Science and Engineering, Saitama University, Saitama 338-8570, Japan
+Research & Development Department, Epsilon Molecular Engineering, Inc, Saitama 338-8570, Japan
+3
+Life and Medical Science Application Interface Platform Development Unit, RIKEN Center for Computational Science, Kobe, Hyogo 650-0047, Japan
+*Corresponding author. Life and Medical Science Application Interface Platform Development Unit, RIKEN Center for Computational Science, Kobe, Hyogo
+650-0047, Japan. E-mail: ymatsunaga@riken.jp
+Associate Editor: Inanc Birol
+2
+
+Abstract
+Motivation: While Protein Language Models (PLMs) fine-tuned on biophysical data achieve high predictive accuracy, the
+physical principles underlying their predictions remain obscure. Deciphering these representations offers a unique oppor­
+tunity to not only interpret model decisions but also to discover novel biophysical insights governing protein properties.
+Here, we present a framework using Sparse Autoencoders (SAEs) to extract mechanistic knowledge from PLMs fine-tuned
+for nanobody thermostability.
+Results: We fine-tuned the ESM-2 model on the nanobody thermostability dataset, achieving superior performance com­
+pared to significantly larger state-of-the-art models. SAE analysis successfully decomposed the model’s dense embed­
+dings into sparse, interpretable features without loss of predictive accuracy. We characterized these features through
+both global and local analyses. Global analysis provided an aggregate map of position-dependent feature contributions,
+whereas local analysis ide

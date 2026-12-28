@@ -1,0 +1,480 @@
+TY  - UNPB
+TI  - Language Modeling Materializes a World Model of Protein Biology
+AU  - Candido, S.
+AU  - Hayes, T.
+AU  - Derry, A.
+AU  - Rao, R.
+AU  - Lin, Z.
+AU  - Verkuil, R.
+AU  - Wu, B. Z.
+AU  - Lee, J. S.
+AU  - Bruguera, E. S.
+AU  - Keval, J. A.
+AU  - Kopylov, M.
+AU  - Pak, J. E.
+AU  - Wu, W.
+AU  - Thomas, N.
+AU  - Mataraso, S.
+AU  - Hsu, A.
+AU  - Trotman-Grant, A. C.
+AU  - Fatras, K.
+AU  - dos Santos Costa, A.
+AU  - Badkundri, R.
+AU  - Akın, H.
+AU  - Oktay, D.
+AU  - Deaton, J.
+AU  - Montabana, E.
+AU  - Sitwala, H.
+AU  - Yu, Y.
+AU  - Wiggert, M.
+AU  - Carlin, D. A.
+AU  - Goering, A. W.
+AU  - Blazejewski, T.
+AU  - Sandora, M.
+AU  - Hla, M.
+AU  - Jia, T. Z.
+AU  - Kloker, L. H.
+AU  - Sofroniew, N. J.
+AU  - Uehara, M.
+AU  - Pannu, J.
+AU  - Bachas, S.
+AU  - Liu, D. S.
+AU  - Sercu, T.
+AU  - Rives, A.
+PY  - 2026
+UR  - https://www.biorxiv.org/content/10.64898/2026.06.03.729735v1.full
+DO  - 10.64898/2026.06.03.729735
+L2  - https://www.biorxiv.org/content/10.64898/2026.06.03.729735v1.full.pdf#page=95
+N1  - 2026-06-04 / bioRxiv 预印本 / 附录 A.4.4.1、A.4.5.2–3，图 S40–S42，A.5.4。作者在七个已知激酶家族中区分共同与特异特征。另在 Pfam 注释边界内收集激活大于零的特征。14,841 个至少有 10 个样本的家族中，超过 88% 的家族内部成对 Jaccard 中位数大于 0.6。10 万个随机跨家族对的中位数为 0.177。另在 68 亿条蛋白上取逐维最大激活、二值化和筛选特征，借助 MinHash 和 LSH 找候选，再核对 Jaccard，并以贪心覆盖选中心。 家族内的中位数、查询排序和中心覆盖是三个实验。整条蛋白要求成员与中心 Jaccard 至少 0.6，未要求成员两两达标。随机跨家族对无法代替同折叠不同超家族的困难负例。 https://huggingface.co/datasets/biohub/ESMC-SAE-Features
+KW  - 家族归类与聚类
+ER  - 
+
+TY  - CPAPER
+TI  - From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models
+AU  - Adams, E.
+AU  - Bai, L.
+AU  - Lee, M.
+AU  - Yu, Y.
+AU  - AlQuraishi, M.
+PY  - 2025
+UR  - https://proceedings.mlr.press/v267/adams25a.html
+T2  - ICML · PMLR 267
+L2  - https://www.biorxiv.org/content/10.1101/2025.02.06.636901v2.full.pdf#page=13
+N1  - 2025-07 / ICML · PMLR 267 / 会议页及 bioRxiv v2 §4.3、附录 A.6，版本间章节有变。在按 30% 一致性去冗余的 Swiss-Prot 上，将单个潜在特征对应到高激活蛋白所属的候选家族。用不同激活阈值判定成员归属，F1 超过 0.7 则计为家族特异特征。作者还比较了不同稀疏度的影响。 0.7 是筛选特征的门槛，不能写成全体家族平均 F1。去掉近重复序列也不保证测试家族从未出现在训练中。 https://github.com/etowahadams/interprot
+KW  - 家族归类与聚类
+ER  - 
+
+TY  - UNPB
+TI  - Mechanistic Interpretability for Protein Language Models: A Validation Framework
+AU  - Chon, P.
+AU  - Andreopoulos, W. B.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.05.29.727021
+DO  - 10.64898/2026.05.29.727021
+L2  - https://www.biorxiv.org/content/10.64898/2026.05.29.727021v1
+N1  - 2026-06-02 / bioRxiv 预印本 / 作者摘要，Europe PMC 题录。作者将 SAE 与跨层转码器并列比较，检验两类已知蛋白之间的可区分性，同时引入邻近类别做更困难的对照。 核对到摘要。窄类别验证的外推能力有限，全库超家族效果暂未核实。
+KW  - 家族归类与聚类
+ER  - 
+
+TY  - CPAPER
+TI  - Towards functional annotation with latent protein language model features
+AU  - Silberg, J.
+AU  - Simon, E.
+AU  - Zou, J.
+PY  - 2025
+UR  - https://proceedings.mlr.press/v311/silberg25a.html
+T2  - MLCB · PMLR 311
+L2  - https://www.biorxiv.org/content/10.1101/2025.10.02.680154v1.full.pdf#page=4
+N1  - 2025-09 / MLCB · PMLR 311 / 图 2、图 5、§3.1，结构注释转移部分。把特征和二十多个来源的注释逐一比对。部分激活模式对应包含多个相关家族的 Pfam clan，比单一 family 更贴切。图 5 中 8 个特征都关联 CL0062，激活区域却不同。作者进一步结合局部结构比对提出 491 项候选缺失 CATH 拓扑注释。 用注释解释激活与根据激活预测未知类别是两个方向。clan、CATH 拓扑与 SCOPe 超家族的定义各异。491 是候选注释数。 https://github.com/jsilbergDS/towards_functional_annotations_plms
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - UNPB
+TI  - Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models
+AU  - Nainani, J.
+AU  - Reimer, B. M.
+AU  - Watts, C.
+AU  - Jensen, D.
+AU  - Green, A. G.
+PY  - 2025
+UR  - https://www.biorxiv.org/content/10.1101/2025.08.22.671739v1
+DO  - 10.1101/2025.08.22.671739
+L2  - https://sage.cs.umass.edu/publication/nainani_motifgated/nainani_motifgated.pdf#page=6
+N1  - 2025-08-28 / bioRxiv 预印本、OpenReview 稿 / §2.4.2、图 3、附表 5–6。用激活最强的 1% 残基的平均值代表序列。负例按长度分组匹配。两个案例预选的 23 个特征与结构域组合中，18 个 AUROC 至少为 0.95。 只验证了预选组合。AUROC 不等于检索准确率，不能把 18/23 写成所有结构域的分类成功率。 https://github.com/NainaniJatinZ/plm_circuits
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - JOUR
+TI  - Unsupervised discovery of functional sequence patterns from protein language model with MotifAE
+AU  - Hou, C.
+AU  - Liu, D.
+AU  - Shen, Y.
+PY  - 2026
+UR  - https://www.nature.com/articles/s41467-026-77333-2
+DO  - 10.1038/s41467-026-77333-2
+T2  - Nature Communications
+L2  - https://pmc.ncbi.nlm.nih.gov/articles/PMC13631247/
+N1  - 2026-09-02 / Nature Communications / 图 5 及相邻正文。考察 5,076 条蛋白及 400 种 CATH 结构域。181 对特征与结构域的 AUROC 超过 0.8，涉及 105 种结构域和 106 个特征。 预测单位是残基。该结果支持尝试局部片段表征，不给出整条序列的超家族归类性能。 https://github.com/CHAOHOU-97/MotifAE
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - JOUR
+TI  - Sparse autoencoders uncover biologically interpretable features in protein language model representations
+AU  - Gujral, O.
+AU  - Bafna, M.
+AU  - Alm, E.
+AU  - Berger, B.
+PY  - 2025
+UR  - https://www.pnas.org/doi/10.1073/pnas.2506316122
+DO  - 10.1073/pnas.2506316122
+T2  - PNAS
+L2  - https://pmc.ncbi.nlm.nih.gov/articles/PMC12403088/
+N1  - 2025-08-19 / PNAS / 家族案例，搜索 NAD kinase 和 11982。作者检查高激活蛋白和功能注释，在 NAD kinase 等家族观察到较特异的激活，也研究蛋白质整体与局部特征的差别。 对若干特征的解释有助于理解可能的机制。未核实大规模未知家族的统一分类得分。 https://github.com/onkarsg10/Rep_SAEs_PLMs
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - JOUR
+TI  - InterPLM: discovering interpretable features in protein language models via sparse autoencoders
+AU  - Simon, E.
+AU  - Zou, J.
+PY  - 2025
+UR  - https://www.nature.com/articles/s41592-025-02836-7
+DO  - 10.1038/s41592-025-02836-7
+T2  - Nature Methods
+L2  - https://arxiv.org/html/2412.12101v1
+N1  - 2025-09-29 / Nature Methods，2024-11 已有预印本 / 生物概念匹配和缺失注释案例，另链为早期版本。检验稀疏特征与残基注释的关联，结合 InterPro 等检查可能缺漏的注释。部分特征可定位到具体结构域。 检测局部概念无法单独确立共同祖先。原始未标注位置中可能有缺失注释。 https://github.com/ElanaPearl/InterPLM
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - UNPB
+TI  - Towards Interpretable Protein Structure Prediction with Sparse Autoencoders
+AU  - Parsan, N.
+AU  - Yang, D. J.
+AU  - Yang, J. J.
+PY  - 2025
+UR  - https://arxiv.org/html/2503.08764v1
+L2  - https://arxiv.org/pdf/2503.08764#page=8
+N1  - 2025-03-11 / arXiv，GEMBio @ ICLR 2025 / 表 1 和附录 E.2。在 256 个 Swiss-Prot 结构域概念中，3B 模型的两种 SAE 分别有 193 和 195 个概念可找到至少一个 F1 大于 0.5 的匹配特征。 精确率按残基、召回率按域统计。概念匹配占比无法直接衡量整条序列的精确率。 https://github.com/johnyang101/reticular-sae
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - UNPB
+TI  - Interpreting and Steering Protein Language Models through Sparse Autoencoders
+AU  - Villegas Garcia, E. N.
+AU  - Ansuini, A.
+PY  - 2025
+UR  - https://arxiv.org/html/2502.09135v1#A1
+L2  - https://openreview.net/pdf?id=jYPlsr1VHF
+N1  - 2025-02-13 / arXiv，LMRL @ ICLR 2025 / 附录 A，数据用途。在约 1.5 万条 SCOPe 结构域序列上训练 SAE，再用注释研究结构特征，如锌指结构域。 SCOPe40 在这里用于学习特征。该工作没有给出你需要的跨 family、同 superfamily 聚类精确率和召回率。 https://github.com/edithvillegas/plm-sae
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - UNPB
+TI  - Interpreting Latent Protein Language Model Features with Geometric Annotations
+AU  - Setlur, S.
+AU  - Mihajlovic, D.
+AU  - Lee, D.
+PY  - 2026
+UR  - https://arxiv.org/html/2608.26419v1
+N1  - 2026-08-26 / arXiv 预印本 / 表 3–4。用几何注释解释特征为何在相同标签的不同残基上表现不同，另考察环境蛋白家族 NMPFams。 预测方向为几何性质解释激活。可用来理解同类内有差异的特征，不能据此断定有新功能亚类。 https://github.com/siddharthsetlur/ProteinLens
+KW  - 结构域与特征解释
+ER  - 
+
+TY  - JOUR
+TI  - Mechanistic interpretability of antibody language models using sparse autoencoders
+AU  - Haque, R.
+AU  - Turnbull, O. M.
+AU  - Parsan, A.
+AU  - Parsan, N.
+AU  - Yang, J. J.
+AU  - Beukenhorst, A. L.
+AU  - Deane, C. M.
+PY  - 2026
+UR  - https://doi.org/10.1093/bioinformatics/btag923
+DO  - 10.1093/bioinformatics/btag923
+T2  - Bioinformatics
+L2  - https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689
+N1  - 2026-12-11 / Bioinformatics，期刊在线日期 / 表 1 和 §3.3.1。将非零残基激活汇总为序列特征，训练逻辑回归区分六类重链 J 基因。验证集宏平均 F1 为 0.97。 这是专门的有监督六分类。与全库未知家族发现的难度和标签不同。Europe PMC 期次日期与期刊网页的上线日期有别，此处用后者。 https://github.com/oxpig/plm-sae
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins
+AU  - Kulikova, A. V.
+AU  - Bookout, A. L.
+AU  - Koch, T. L.
+AU  - Safavi-Hemami, H.
+PY  - 2026
+UR  - https://www.biorxiv.org/content/10.64898/2026.08.20.746077v2
+DO  - 10.64898/2026.08.20.746077
+L2  - https://www.biorxiv.org/content/10.64898/2026.08.20.746077v1.full.pdf#page=17
+N1  - 2026-08-21 / bioRxiv 预印本，日期按 v1 / v1 表 1 和表 3，另列 v2 页面。按特征取序列上最大值，在训练集按单特征 F1 排序后拟合逻辑回归。v1 人类分泌组结果为精确率 0.689、召回率 0.887、F1 0.776。 这些数值属于人类分泌组表格，不能代替其他物种或全部交叉验证结果。此类功能相似的蛋白不必同源。 https://github.com/akulikova64/sae-neuropeptide-predictor
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Interpretable enzyme function prediction via sparse autoencoder features of ESMC across the microbial protein universe
+AU  - Hu, Y.
+AU  - Cheng, W.
+AU  - Wang, J.
+AU  - Liu, Y.
+PY  - 2026
+UR  - https://arxiv.org/html/2606.12209v1
+L2  - https://arxiv.org/html/2606.12209v1#S2.SS3
+N1  - 2026-06-10 / arXiv 预印本 v1 / §2.3、表 1–2、图 2，复算见页首。4,868 条序列，按类分层做 80/20 划分。表 1 用逻辑回归读出，二值、强度、二者拼接的 Top-1 分别为 78.85%、83.37%、85.63%，BLASTp 为 80.49%。 摘要的表述易令人误以为无监督。正文训练了分类器。3-mer Jaccard 小于 0.2 不等于序列一致性小于 20%。表 1 的二值 Top-5 为 88.50%，按图 2 和表 2 复算约 70.01%，分母是否一致暂未核实。 https://github.com/YueHuLab/esmc-sae-enzyme-function
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Protein language models complement, but do not replace, homology search for EC number prediction
+AU  - Zhang, X.
+AU  - Reloj, J. R.
+PY  - 2026
+UR  - https://doi.org/10.21203/rs.3.rs-11803377/v1
+DO  - 10.21203/rs.3.rs-11803377/v1
+L2  - https://europepmc.org/search?query=DOI%3A%2210.21203%2Frs.3.rs-11803377%2Fv1%22
+N1  - 2026-11-23 / Research Square 预印本 v1 / 预印本摘要，Europe PMC DOI 检索。作者摘要报告共 3,394 条测试酶，按每条酶计算 F1。同源检索转移均值 0.604，最强单 PLM 0.617，SAE 与同源对照相当，混合模型为 0.638。 仅核到作者摘要。SAE 单独点估计暂未核实，0.638 属于组合模型。测试集、F1 和 EC 粒度与 Hu 等不同，不能直接比高低。
+KW  - 功能与专门分类
+ER  - 
+
+TY  - CPAPER
+TI  - ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders
+AU  - Liu, X.
+AU  - Lei, H.
+AU  - Liu, Y.
+AU  - Liu, Y.
+AU  - Hu, W.
+PY  - 2026
+UR  - https://doi.org/10.1609/aaai.v40i1.37044
+DO  - 10.1609/aaai.v40i1.37044
+T2  - AAAI 2026
+L2  - https://arxiv.org/html/2509.05309v2
+N1  - 2026-01-19 / AAAI 2026，日期按 arXiv v2 / 表 1、§5.1–5.2，数值取自 v2。将生物注释和本体关系引入 SAE 训练。77,647 条蛋白的任务中，平均 Fmax 从稠密线性探针的 0.537 提升至 0.579，平均 AUPR 从 0.522 降至 0.487。 结果随指标变化。训练时使用了标签，不能与纯无监督聚类并列宣称获胜。 https://github.com/nju-websoft/ProtSAE
+KW  - 功能与专门分类
+ER  - 
+
+TY  - JOUR
+TI  - G4SAINT enables interpretable prediction of RNA G-quadruplex binding proteins across the human proteome via domain-guided learning
+AU  - Weng, N.
+AU  - Xiong, D.
+AU  - Shu, H.
+AU  - Tao, T.
+AU  - Sun, X.
+PY  - 2026
+UR  - https://academic.oup.com/bib/article/27/6/bbag637/9102965
+DO  - 10.1093/bib/bbag637
+T2  - Briefings in Bioinformatics
+N1  - 2026-11-19 / Briefings in Bioinformatics / RBD-OCC 方法段、表 4。比较结构域内外激活以构造识别结构域出现位置的信号。表 4 中完整方法 PR-AUC 为 0.3795 ± 0.0072，去掉 RBD-OCC 时为 0.3789 ± 0.0098。 在这个指标上单独加入该模块的点估计变化很小。完整模型相对其他模型的差值包含其他模块的贡献。
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Sparse Autoencoder Features Causally Influence Active-Site Token Predictions
+AU  - Hatua, A.
+AU  - Babjac, A. N.
+AU  - Hoarfrost, A.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.07896v1
+L2  - https://arxiv.org/abs/2612.07896
+N1  - 2026-12-04 / arXiv 预印本 / EC-specific features 与层间探针部分。作者分析不同层的功能信息，再看 EC 相关稀疏特征在位点上的激活及其对模型预测的影响。 残基定位结果、原始稠密表示的探针成绩和用 SAE 进行整条序列分类是三种不同结果。
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints
+AU  - Zhu, W.
+AU  - Wang, S.
+AU  - Liu, X.
+AU  - Xue, Y.
+AU  - Shen, H.
+AU  - Chen, B.
+AU  - Pan, X.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.09.27.754758
+DO  - 10.64898/2026.09.27.754758
+N1  - 2026-10-02 / bioRxiv 预印本 / 作者摘要，Europe PMC 题录。将两条蛋白的共同激活、激活差异等组成交换蛋白顺序后不变的特征。作者发现即使训练测试蛋白无交集，亚细胞位置等信号仍能影响判断。 核到摘要。PPI 与同源是不同关系。可借鉴对成对打分的偏差审计，不能拿该任务数值估计同源性。
+KW  - 功能与专门分类
+ER  - 
+
+TY  - UNPB
+TI  - Protein Circuit Tracing via Cross-layer Transcoders
+AU  - Tsui, D.
+AU  - Talreja, K.
+AU  - Saeedi, D.
+AU  - Aghazadeh, A.
+PY  - 2026
+UR  - https://arxiv.org/html/2602.12026v2
+L2  - https://arxiv.org/abs/2602.12026
+N1  - 2026-05-13 / arXiv v2 / §2.2、图 1c、附录 D.1、E、H。原模型的家族分类器平均 F1 为 0.92 ± 0.10，替代回路为 0.82 ± 0.19。另在五个大家族中观察分类回路重叠。 任务很直接，主模型为跨层转码器。监督筛出的回路节点重叠和原始 SAE 集合重叠不同。89% 表示相对保留的性能。 https://github.com/amirgroup-codes/ProtoMech
+KW  - 方法与对照
+ER  - 
+
+TY  - UNPB
+TI  - Generative Latent Priors for Interpreting and Steering Protein Language Models
+AU  - Hinjos, D.
+AU  - Urcelay, L.
+PY  - 2026
+UR  - https://arxiv.org/html/2611.09818v1
+L2  - https://arxiv.org/pdf/2611.09818#page=22
+N1  - 2026-11-06 / arXiv，NeurIPS 工作坊 / §4.2 和附录 D。110 个离散概念中，105 个由单个 GLP 单元取得更高 AUROC。但对这 105 个概念，联合至多 20 个 SAE 特征的探针可在其中 101 个达到作者的追平标准。 主方法 GLP 和 SAE 不同。联合探针有监督，不能据此推算无监督家族聚类精度。
+KW  - 方法与对照
+ER  - 
+
+TY  - UNPB
+TI  - Executable annotations of SAE features
+AU  - Singh, A. N.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.29416v1
+L2  - https://arxiv.org/abs/2612.29416
+N1  - 2026-12-17 / arXiv 预印本 / §5、图 4。蛋白案例中，28 个特征分别对应一个锌指模式的不同位置。 共享特征个数可能受重复编码影响。该案例未给出这种现象在所有蛋白中的占比。 https://github.com/ansingh1214/feature-dissection
+KW  - 方法与对照
+ER  - 
+
+TY  - UNPB
+TI  - Curated annotations locate biological concepts in protein language models from layers to neurons
+AU  - Hallee, L.
+AU  - Gleghorn, J. P.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.11.19.767884
+DO  - 10.64898/2026.11.19.767884
+N1  - 2026-11-20 / bioRxiv 预印本 / 摘要，注释打乱和留出验证分析。作者比较了稠密神经元、旋转表示和 SAE，提醒在大量特征与注释中寻找最佳匹配时，需要独立数据验证。 核到作者摘要及相关结果。特征能够被某个标签解释与标签能够在新家族上被正确预测，证据强度不同。
+KW  - 方法与对照
+ER  - 
+
+TY  - UNPB
+TI  - Structure tokens sharpen the feature vocabulary of protein language models
+AU  - Steenwyk, J. L.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.05.12.724593
+DO  - 10.64898/2026.05.12.724593
+L2  - https://www.biorxiv.org/content/10.64898/2026.05.12.724593v1.full.pdf#page=1
+N1  - 2026-05-14 / bioRxiv 预印本 / 摘要及跨模型匹配分析。按作者的特征匹配定义，两模型间约 78% 的特征趋同，置换对照为 14.2%。 这个比例取决于匹配规则。不同字典特征的编号不自动对应，不能直接将 6B 的特征编号移植到 600M。
+KW  - 方法与对照
+ER  - 
+
+TY  - CPAPER
+TI  - Decoding Loss-of-Function Variants with Sparse Concept Features of ESM-2
+AU  - Kim, S.
+AU  - Ha, D.
+PY  - 2026
+UR  - https://openreview.net/pdf/2a7352cd3fe8dc2f8b1592d3728d4cb729dcaed4.pdf#page=2
+T2  - GenBio @ ICML 工作坊
+N1  - 2026 / GenBio @ ICML 工作坊 / 工作坊论文第 2 页和代码。分析五个激酶数据集，将激活变化映射到家族多序列比对的位置。 家族和比对已知。可以借鉴位置一致性检验，预测目标为变异效应。 https://github.com/Doyeon-Ha/lof_sae
+KW  - 方法与对照
+ER  - 
+
+TY  - UNPB
+TI  - Sparse Autoencoders for Low-N Protein Function Prediction and Design
+AU  - Tsui, D.
+AU  - Talreja, K.
+AU  - Aghazadeh, A.
+PY  - 2025
+UR  - https://arxiv.org/abs/2508.18567
+N1  - 2025-08-25 / arXiv 版本 / 摘要。比较稀疏特征与稠密表征在标注样本很少时的适应度外推，包含训练样本仅 24 条的实验。 核到论文摘要。小样本回归可提供对照思路，不能用来证明跨家族识别。
+KW  - 延伸阅读
+ER  - 
+
+TY  - JOUR
+TI  - Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction
+AU  - Murakami, T.
+AU  - Hashidate, Y.
+AU  - Matsunaga, Y.
+PY  - 2026
+UR  - https://doi.org/10.1093/bioinformatics/btag685
+DO  - 10.1093/bioinformatics/btag685
+T2  - Bioinformatics
+N1  - 2026-10 / Bioinformatics，按卷期 / 期刊摘要。将已针对纳米抗体性质微调的模型分解为可解释特征，分析同类序列之间的差别。 核到摘要。同一家族内部的性质预测，有明确的监督信号。
+KW  - 延伸阅读
+ER  - 
+
+TY  - UNPB
+TI  - Interpretable determinants of protein thermostability in protein design and foundation models
+AU  - Hameedi, M. A.
+AU  - Martinez, Z. A.
+AU  - Schaus, L.
+AU  - Thomson, M.
+AU  - Mayo, S. L.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.12.11.773404
+DO  - 10.64898/2026.12.11.773404
+N1  - 2026-12-14 / bioRxiv 预印本 / 作者摘要。用稀疏字典梳理与蛋白热稳定性相关的性质。 核到作者摘要。跨蛋白共享的稳定性信号可能与家族关系无关，具体影响需验证。
+KW  - 延伸阅读
+ER  - 
+
+TY  - UNPB
+TI  - Towards Sparse Causal Features for Zero-shot Mutation Effect Prediction in a Protein Language Model
+AU  - Mohanty, S.
+AU  - Phutela, M.
+AU  - Green, A. G.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.08.28.747907
+DO  - 10.64898/2026.08.28.747907
+N1  - 2026-09-03 / bioRxiv 预印本 / 作者摘要。用稀疏特征、归因和激活干预研究哪些信息参与模型预测。 核到摘要。解释模型对变异的响应无法直接验证超家族关系。
+KW  - 延伸阅读
+ER  - 
+
+TY  - UNPB
+TI  - Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models
+AU  - Wang, M.
+AU  - Yuan, M.
+AU  - Vasilakos, A. V.
+AU  - He, Y.
+AU  - Ren, Z.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.05.12.724472
+DO  - 10.64898/2026.05.12.724472
+N1  - 2026-05-15 / bioRxiv 预印本 / 作者摘要。利用稀疏特征调整模型内部表示，在多套变异效应数据上评价。 核到摘要。此处优化变异分数，未核实家族分类实验。
+KW  - 延伸阅读
+ER  - 
+
+TY  - UNPB
+TI  - ProtSent: Protein Sentence Transformers
+AU  - Ofer, D.
+AU  - Perets, O.
+AU  - Linial, M.
+AU  - Rappoport, N.
+PY  - 2026
+UR  - https://arxiv.org/html/2605.06830v2
+N1  - 2026-10-19 / arXiv v2 / §5.2 和附录 E.1。对模型做带家族等监督信号的对比后训练。在文中 SCOPe-40 家族任务上，35M 模型的调整兰德指数 ARI 从 0.054 提升至 0.507。 可借鉴数据划分与检索指标。主结果是有监督家族层级，无监督 superfamily 合并需要另作评测。
+KW  - 非 SAE 主方法与综述
+ER  - 
+
+TY  - UNPB
+TI  - PLMView: collaborative protein language model representations for fast and scalable specialized protein function inference
+AU  - Pho, V.
+AU  - Bianchi, A. N.
+AU  - Scarsini, M.
+AU  - Bowler, C.
+AU  - Carbone, A.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.07.31.742035
+DO  - 10.64898/2026.07.31.742035
+L2  - https://www.biorxiv.org/content/10.64898/2026.07.31.742035v1.full.pdf#page=25
+N1  - 2026-08-05 / bioRxiv 预印本 / Discussion，第 25 页。研究如何在同源家族内区分更细的功能，并标记可能与特异性有关的残基。与 SAE 的结合出现在未来工作中。 可借鉴功能分层的评测任务。未将其计作已验证 SAE 的论文。
+KW  - 非 SAE 主方法与综述
+ER  - 
+
+TY  - UNPB
+TI  - What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability
+AU  - Makus, Y. V.
+AU  - Orlov, A. V.
+AU  - Ashniev, G. A.
+AU  - Nikitin, P. I.
+AU  - Orlova, N. N.
+PY  - 2026
+UR  - https://doi.org/10.64898/2026.03.04.709491
+DO  - 10.64898/2026.03.04.709491
+N1  - 2026-03-06 / bioRxiv 综述预印本 / 摘要。归纳注释匹配、模型内部干预、独立实验验证的区别，并提示重复使用同源数据资源可能造成循环论证。 核到作者摘要。仅用作方法学背景，未计为原创家族分类实验。
+KW  - 非 SAE 主方法与综述
+ER  - 
+
+TY  - DATA
+TI  - Benchmarking Protein Language Model Embeddings for Multi-label Enzyme Function Prediction
+AU  - Zhang, X.
+PY  - 2026
+UR  - https://github.com/xiaoyu12/ec_bench
+DO  - 10.6084/m9.figshare.33402301
+L2  - https://doi.org/10.6084/m9.figshare.33402301
+N1  - 2026-09-01 / 作者手稿、代码和 Figshare 数据 / 作者 README 的 Overview 和 Key findings。日期对应数据记录。作者在 MMseqs2 30% 聚类设置下报告，600M SAE 最大池化加线性分类器的 micro-F1 为 0.881，macro-F1 为 0.791。BLASTp 为 0.867 和 0.768。使用不同分类器或不同去冗余程度，排名会变。 与 Zhang 和 Reloj 的 11 月预印本有作者与主题重叠，按资源单列，独立研究关系暂未核实。聚类阈值无法保证所有训练测试对均低于该一致性。 https://github.com/xiaoyu12/ec_bench/blob/258d8ef31fcb73fc069646e212f0f00b8a6a706a/code/scripts/compute_embeddings.py#L37-L38
+KW  - 配套基准
+ER  - 

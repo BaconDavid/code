@@ -1,0 +1,1 @@
+{"title": "Towards Automated Protein Family Annotation in SCOPe Using Protein Language Models", "doi": "10.1177/11779322261501059", "year": {"date-parts": [[2026, 10, 21]]}}

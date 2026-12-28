@@ -1,0 +1,3 @@
+Sequences done : 364/364
+Preloading time : 1.0539071559906006 s
+Total comparison time : 16.72211527824402 s

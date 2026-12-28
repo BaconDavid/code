@@ -1,0 +1,31 @@
+Preprint
+
+P ROT S ENT: P ROTEIN S ENTENCE T RANSFORMERS
+Dan Ofer1,∗ Oriel Perets2,∗ Michal Linial1 Nadav Rappoport2
+1
+Department of Biological Chemistry, The Hebrew University of Jerusalem
+2
+Stein Faculty of Computer and Information Science, Ben-Gurion University of the Negev
+∗
+Equal contribution. Correspondence: orielpe@post.bgu.ac.il
+
+arXiv:2605.06830v2 [cs.LG] 19 Oct 2026
+
+A BSTRACT
+Protein language models produce rich per-residue representations, but the sequence
+embeddings obtained by mean-pooling them are never trained to place related
+proteins near one another, so the geometry that retrieval, clustering and nearestneighbor transfer depend on is never optimized directly. We present ProtSent,
+a contrastive post-training framework that supervises a protein language model
+with three types of biological relation at once, Pfam family co-membership, AlphaFold DB structural clusters and STRING interactions, and with deep mutational
+scanning fitness ordering as an optional fourth. It needs no structure at training or
+inference, trains on corpora filtered at 40% sequence identity against the benchmark
+test sets they most resemble, and is applied to ESM-2 (35M and 150M parameters)
+and ESM-C (300M). Post-training makes structural family membership recoverable from the frozen embedding without a trained readout: on SCOPe-40, the
+adjusted Rand index of the 35M model rises from 0.054 (near chance) to 0.507,
+and family retrieval gains +0.185, +0.190 and +0.424 Recall@1 over the three
+frozen backbones, with paired bootstrap intervals excluding zero. On the CATH
+midnight-zone benchmark, homologous-superfamily accuracy rises from 40.7%
+to 56.7% at 35M and from 43.3% to 62.7% at 150M, more than the 12 points a
+CATH-supervised model gains over its own base. Against a maximally sensitive
+HMMER search, alignment keeps the best single hit at both ESM-2 scales, but
+the embedding leads 

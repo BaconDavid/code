@@ -1,0 +1,11 @@
+2026-12-17T23:40:13+08:00
+17.b804f
+v7.526 (2024/Apr/26)
+HHblits 3.3.0:
+blastp: 2.5.0+
+ Package: blast 2.5.0, build Sep 20 2018 01:34:18
+pandoc 3.10
+Python 3.10.8
+{'biopython': '1.85', 'numba': '0.61.0', 'numpy': '2.1.0', 'pandas': '2.2.3', 'scipy': '1.15.2', 'scikit-learn': '1.6.1', 'igraph': '0.11.8', 'leidenalg': '0.10.2', 'matplotlib': '3.10.1'}
+2.2.2+cu118 2.0.0
+ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c

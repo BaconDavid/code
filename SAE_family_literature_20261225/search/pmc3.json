@@ -1,0 +1,137 @@
+{
+ "query": "(TITLE_ABS:\"SAE\" OR TITLE_ABS:\"SAEs\" OR TITLE_ABS:\"sparse auto-encoder\" OR TITLE_ABS:\"sparse features\" OR TITLE_ABS:\"mechanistic interpretability\") AND (TITLE_ABS:\"protein language\" OR TITLE_ABS:\"protein families\" OR TITLE_ABS:\"ESM-2\" OR TITLE_ABS:\"ESM2\" OR TITLE_ABS:\"ESMC\" OR TITLE_ABS:Pfam)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22SAE%22+OR+TITLE_ABS%3A%22SAEs%22+OR+TITLE_ABS%3A%22sparse+auto-encoder%22+OR+TITLE_ABS%3A%22sparse+features%22+OR+TITLE_ABS%3A%22mechanistic+interpretability%22%29+AND+%28TITLE_ABS%3A%22protein+language%22+OR+TITLE_ABS%3A%22protein+families%22+OR+TITLE_ABS%3A%22ESM-2%22+OR+TITLE_ABS%3A%22ESM2%22+OR+TITLE_ABS%3A%22ESMC%22+OR+TITLE_ABS%3APfam%29%29+AND+FIRST_PDATE%3A%5B2024-01-01+TO+2026-12-25%5D&format=json&pageSize=1000&resultType=core",
+ "count": 26,
+ "results": [
+  [
+   "Mechanistic interpretability of antibody language models using sparse autoencoders.",
+   "10.1093/bioinformatics/btag923",
+   "2026-11-01"
+  ],
+  [
+   "Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction.",
+   "10.1093/bioinformatics/btag685",
+   "2026-10-01"
+  ],
+  [
+   "Mechanistic Interpretability of Protein Language Models Reveals Encoded Structural and Functional Properties of Intrinsically Disordered Proteins",
+   "10.64898/2026.09.10.750691",
+   "2026-09-13"
+  ],
+  [
+   "Protein language models complement, but do not replace, homology search for EC number prediction",
+   "10.21203/rs.3.rs-11803377/v1",
+   "2026-11-23"
+  ],
+  [
+   "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
+   "10.1073/pnas.2506316122",
+   "2025-08-19"
+  ],
+  [
+   "Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins",
+   "10.64898/2026.08.20.746077",
+   "2026-08-21"
+  ],
+  [
+   "Mechanistic Interpretability for Protein Language Models: A Validation Framework",
+   "10.64898/2026.05.29.727021",
+   "2026-06-02"
+  ],
+  [
+   "Mechanistic Interpretability of Fine-Tuned Protein Language Models for Nanobody Thermostability Prediction",
+   "10.64898/2025.12.22.695878",
+   "2025-12-24"
+  ],
+  [
+   "From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",
+   "10.1101/2025.02.06.636901",
+   "2025-02-08"
+  ],
+  [
+   "Interpretable Antimicrobial Peptide Activity Prediction for E. Coli Using Contrastive Regression and Sparse Autoencoders",
+   "10.64898/2026.12.15.774244",
+   "2026-12-16"
+  ],
+  [
+   "Towards functional annotation with latent protein language model features",
+   "10.1101/2025.10.02.680154",
+   "2025-10-04"
+  ],
+  [
+   "Protein Language Model Embeddings Distinguish Catalytic from Structural Zinc-Binding Sites with Interpretable Attention Signatures.",
+   "10.1021/acs.jcim.5c03142",
+   "2026-02-27"
+  ],
+  [
+   "Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints",
+   "10.64898/2026.09.27.754758",
+   "2026-10-02"
+  ],
+  [
+   "Unsupervised discovery of functional sequence patterns from protein language model with MotifAE.",
+   "10.1038/s41467-026-77333-2",
+   "2026-09-02"
+  ],
+  [
+   "Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models",
+   "10.64898/2026.05.12.724472",
+   "2026-05-15"
+  ],
+  [
+   "InterPLM: Discovering Interpretable Features in Protein Language Models via Sparse Autoencoders",
+   "10.1101/2024.11.14.623630",
+   "2024-11-15"
+  ],
+  [
+   "Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models",
+   "10.1101/2025.08.22.671739",
+   "2025-08-28"
+  ],
+  [
+   "HyperACP: A cutting-edge hybrid framework for anticancer peptide classification via scalable feature extraction and adaptive neighbor-based synthesis.",
+   "10.1371/journal.pcbi.1013489",
+   "2025-09-11"
+  ],
+  [
+   "ProVenTL: a transfer-learning framework for predicting peptide-protein interactions derived from snake venom for cancer therapeutics.",
+   "10.1007/s10822-026-00801-w",
+   "2026-04-02"
+  ],
+  [
+   "Artificial intelligence and automation in enzyme engineering: evolution, advances, and future perspectives.",
+   "10.1186/s40643-026-01096-3",
+   "2026-07-10"
+  ],
+  [
+   "MotifAE Reveals Functional Sequence Patterns from Protein Language Model: Unsupervised Discovery and Interpretability Analysis",
+   "10.1101/2025.11.04.686576",
+   "2025-11-05"
+  ],
+  [
+   "Interaction-Token Structural Alignment (ITSA): An Interpretable Framework for Protein Similarity Based on Residue-Level Chemical Interactions",
+   "10.21203/rs.3.rs-10101684/v1",
+   "2026-07-30"
+  ],
+  [
+   "The Role of Artificial Intelligence and Machine Learning in Predictive Virology: Forecasting, Tracking, and Combating Viral Threats.",
+   "10.1177/15303667261469037",
+   "2026-07-16"
+  ],
+  [
+   "ProVenTL: A Transfer-Learning Framework for Predicting Peptide–Protein Interactions Derived from Snake Venom for Cancer Therapeutics",
+   "10.21203/rs.3.rs-7872512/v1",
+   "2025-11-04"
+  ],
+  [
+   "Deep learning-driven decoding of ubiquitination: from regulatory mechanisms to targeted protein degradation.",
+   "10.1186/s13062-026-00848-7",
+   "2026-06-01"
+  ],
+  [
+   "LkaM-PTM: Predicting PTM sites through multimodal protein features from capturing cross-field information.",
+   "10.1016/j.artmed.2025.103297",
+   "2025-11-03"
+  ]
+ ]
+}

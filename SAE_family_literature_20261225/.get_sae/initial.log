@@ -1,0 +1,55 @@
+3 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+7 failed 403 text/html; charset=UTF-8 curl: (56) The requested URL returned error: 403
+ www.pnas.org
+1 failed 451 text/plain curl: (56) The requested URL returned error: 451
+ biohub.ai
+1 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+7 failed 403 text/html; charset=UTF-8 curl: (56) The requested URL returned error: 403
+ europepmc.org
+6 failed 503 text/html; charset=utf-8 curl: (56) The requested URL returned error: 503
+ www.nature.com
+6 failed 403 text/html; charset=UTF-8 curl: (56) The requested URL returned error: 403
+ europepmc.org
+8 failed 503 text/html; charset=utf-8 curl: (56) The requested URL returned error: 503
+ www.nature.com
+OK 5 [26, 1.0] 11.03 https://sage.cs.umass.edu/publication/nainani_motifgated/nainani_motifgated.pdf
+OK 9 [16, 1.0] 2.61 https://arxiv.org/pdf/2503.08764
+13 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+OK 14 [17, 1.0] 0.59 https://arxiv.org/pdf/2606.12209
+OK 11 [25, 1.0] 1.87 https://arxiv.org/pdf/2608.26419
+OK 10 [11, 1.0] 1.49 https://arxiv.org/pdf/2502.09135
+19 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+OK 18 [10, 1.0] 0.34 https://arxiv.org/pdf/2612.07896
+OK 2 [17, 1.0] 5.75 https://raw.githubusercontent.com/mlresearch/v267/main/assets/adams25a/adams25a.pdf
+4 failed 200 application/octet-stream curl: (28) Operation timed out after 40001 milliseconds with 5040 raw.githubusercontent.com
+4 failed 404 text/html; charset=utf-8 curl: (56) The requested URL returned error: 404
+ proceedings.mlr.press
+4 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+23 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+24 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+25 failed 403 text/html curl: (56) The requested URL returned error: 403
+ openreview.net
+8 failed 200 application/pdf curl: (28) Operation timed out after 40001 milliseconds with 5531 arxiv.org
+28 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+29 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+30 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+OK 21 [22, 1.0] 1.82 https://arxiv.org/pdf/2611.09818
+32 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+33 failed 429 text/plain; charset=UTF-8 curl: (56) The requested URL returned error: 429
+ www.biorxiv.org
+OK 31 [28, 1.0] 0.46 https://arxiv.org/pdf/2605.06830
+OK 16 [17, 1.0] 5.38 https://arxiv.org/pdf/2509.05309
+20 failed 200 application/pdf curl: (28) Operation timed out after 40003 milliseconds with 6829 arxiv.org
+OK 22 [26, 1.0] 1.1 https://arxiv.org/pdf/2612.29416
+OK 26 [15, 1.0] 6.19 https://arxiv.org/pdf/2508.18567

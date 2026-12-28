@@ -1,0 +1,4 @@
+dev 3864 938 467 known 2534 multi family SF 131 seqfiles 17 min score 0.26045093 test verified
+test 11313 3009 1598 known 7679 multi family SF 380 seqfiles 17 min score 0.26010165 test verified
+all 15177 3947 2065 known 10213 multi family SF 511 seqfiles 17 min score 0.26003724 test verified
+OK, all assertions passed

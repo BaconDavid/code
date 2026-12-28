@@ -1,0 +1,252 @@
+{
+ "query": "\"sparse autoencoders\" AND \"protein language\"",
+ "url": "https://api.openalex.org/works?filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-25%2Ctitle_and_abstract.search%3A%22sparse+autoencoders%22+AND+%22protein+language%22&per_page=150&select=title%2Cdoi%2Cpublication_date",
+ "count": 49,
+ "results": [
+  [
+   "InterPLM: discovering interpretable features in protein language models via sparse autoencoders",
+   "https://doi.org/10.1038/s41592-025-02836-7",
+   "2025-09-29"
+  ],
+  [
+   "Sparse autoencoders uncover biologically interpretable features in protein language model representations",
+   "https://doi.org/10.1073/pnas.2506316122",
+   "2025-08-19"
+  ],
+  [
+   "Interpreting and Steering Protein Language Models through Sparse Autoencoders",
+   "https://doi.org/10.48550/arxiv.2502.09135",
+   "2025-02-13"
+  ],
+  [
+   "From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",
+   "https://doi.org/10.1101/2025.02.06.636901",
+   "2025-02-08"
+  ],
+  [
+   "ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders",
+   "https://doi.org/10.1609/aaai.v40i1.37044",
+   "2026-03-14"
+  ],
+  [
+   "ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders",
+   "https://doi.org/10.48448/nzdq-vj10",
+   "2026-01-07"
+  ],
+  [
+   "data and model weights for MotifAE, a sparse autoencoder for unsupervised discovery of functional motifs from protein language model.",
+   "https://doi.org/10.5281/zenodo.17488190",
+   "2025-10-30"
+  ],
+  [
+   "Cross-seed reproducibility depends on the measurement, not only the model: sparse autoencoder features in a protein language model (code)",
+   "https://doi.org/10.5281/zenodo.24430052",
+   "2026-11-22"
+  ],
+  [
+   "Cross-seed reproducibility depends on the measurement, not only the model: sparse autoencoder features in a protein language model (project record)",
+   "https://doi.org/10.5281/zenodo.24226556",
+   "2026-11-21"
+  ],
+  [
+   "Towards Interpretable Protein Structure Prediction with Sparse Autoencoders",
+   "https://doi.org/10.48550/arxiv.2503.08764",
+   "2025-03-11"
+  ],
+  [
+   "Cross-seed reproducibility depends on the measurement, not only the model: sparse autoencoder features in a protein language model (derived data and decoder matrices)",
+   "https://doi.org/10.5281/zenodo.24074393",
+   "2026-11-21"
+  ],
+  [
+   "Mechanistic interpretability of antibody language models using sparse autoencoders",
+   "https://doi.org/10.1093/bioinformatics/btag923",
+   "2026-11-30"
+  ],
+  [
+   "Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints",
+   "https://doi.org/10.64898/2026.09.27.754758",
+   "2026-10-02"
+  ],
+  [
+   "Sparse Autoencoders Reveal Interpretable Structure in Small Gene Language Models",
+   "https://doi.org/10.48550/arxiv.2507.07486",
+   "2025-07-10"
+  ],
+  [
+   "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+   "https://doi.org/10.48550/arxiv.2612.07896",
+   "2026-12-04"
+  ],
+  [
+   "SAE-RNA: A Sparse Autoencoder Model for Interpreting RNA Language Model Representations",
+   "https://doi.org/10.48550/arxiv.2510.02734",
+   "2025-10-03"
+  ],
+  [
+   "Generative modeling of intrinsically disordered protein regions by reinforcing sparse autoencoder features",
+   "https://doi.org/10.48550/arxiv.2610.02189",
+   "2026-10-01"
+  ],
+  [
+   "Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins",
+   "https://doi.org/10.64898/2026.08.20.746077",
+   "2026-08-21"
+  ],
+  [
+   "Opening the Black Box of Scientific Foundation Models: A Review of Sparse Autoencoders for Mechanistic Interpretability",
+   "https://doi.org/10.2139/ssrn.6955478",
+   "2026-01-01"
+  ],
+  [
+   "Interpretable Antimicrobial Peptide Activity Prediction for E. Coli Using Contrastive Regression and Sparse Autoencoders",
+   "https://doi.org/10.64898/2026.12.15.774244",
+   "2026-12-16"
+  ],
+  [
+   "Towards Mechanistic Interpretability of Antimicrobial Resistance Proteins Using Sparse Autoencoders and Cross-Layer Transcoders",
+   "https://doi.org/10.31979/etd.tj23-rm78",
+   "2026-01-01"
+  ],
+  [
+   "Interpretable enzyme function prediction via sparse autoencoder features of ESMC across the microbial protein universe",
+   "https://doi.org/10.48550/arxiv.2606.12209",
+   "2026-06-10"
+  ],
+  [
+   "Sparse Autoencoder Decomposition of Clinical Sequence Model Representations: Feature Complexity, Task Specialisation, and Mortality Prediction",
+   "https://doi.org/10.48550/arxiv.2605.04072",
+   "2026-04-13"
+  ],
+  [
+   "Bridging the Validation Gap: Causal and Experimental Verification of Sparse Autoencoder-Discovered Features in Biological Foundation Models",
+   "https://doi.org/10.2139/ssrn.7049758",
+   "2026-01-01"
+  ],
+  [
+   "SAE Interpretability Dataset for Protein Language Models",
+   "https://doi.org/10.5281/zenodo.20379179",
+   "2026-05-25"
+  ],
+  [
+   "Circuit Tracing in Autoregressive Protein Language Models",
+   "https://doi.org/10.48550/arxiv.2606.16044",
+   "2026-06-14"
+  ],
+  [
+   "Code and results for: Feature Scaling Distorts Linear-Probe Evaluation of Protein Sparse Autoencoder Codes That Keep Weakly Active Rare Latents",
+   "https://doi.org/10.5281/zenodo.25063637",
+   "2026-12-10"
+  ],
+  [
+   "Mechanistic Interpretability for Protein Language Models: A Validation Framework",
+   "https://doi.org/10.64898/2026.05.29.727021",
+   "2026-06-02"
+  ],
+  [
+   "Towards functional annotation with latent protein language model features",
+   "https://doi.org/10.1101/2025.10.02.680154",
+   "2025-10-04"
+  ],
+  [
+   "Structure tokens sharpen the feature vocabulary of protein language models",
+   "https://doi.org/10.64898/2026.05.12.724593",
+   "2026-05-14"
+  ],
+  [
+   "Interpreting Latent Protein Language Model Features with Geometric Annotations",
+   "https://doi.org/10.48550/arxiv.2608.26419",
+   "2026-08-26"
+  ],
+  [
+   "Automated Neuron Labelling Enables Generative Steering and Interpretability in Protein Language Models",
+   "https://doi.org/10.48550/arxiv.2507.06458",
+   "2025-07-08"
+  ],
+  [
+   "Mechanistic Interpretability of Fine-Tuned Protein Language Models for Nanobody Thermostability Prediction",
+   "https://doi.org/10.5281/zenodo.18012026",
+   "2025-12-21"
+  ],
+  [
+   "Unsupervised discovery of functional sequence patterns from protein language model with MotifAE",
+   "https://doi.org/10.1038/s41467-026-77333-2",
+   "2026-09-02"
+  ],
+  [
+   "Benchmarking Protein Language Model Embeddings for Multi-labelEnzyme Function Prediction",
+   "https://doi.org/10.6084/m9.figshare.33402301",
+   "2026-09-01"
+  ],
+  [
+   "Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction",
+   "https://doi.org/10.1093/bioinformatics/btag685",
+   "2026-09-19"
+  ],
+  [
+   "Protein Language Models: How Transformer Architectures Are Revolutionizing Drug Discovery and Bioinformatics",
+   "https://doi.org/10.5281/zenodo.19659133",
+   "2026-04-20"
+  ],
+  [
+   "Linear Accessibility Without Sparse Decomposition: Toxin-Related Information in Protein Language Model Representations",
+   "https://doi.org/10.5281/zenodo.22637264",
+   "2026-09-06"
+  ],
+  [
+   "Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models",
+   "https://doi.org/10.64898/2026.05.12.724472",
+   "2026-05-15"
+  ],
+  [
+   "Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models",
+   "https://doi.org/10.1101/2025.08.22.671739",
+   "2025-08-28"
+  ],
+  [
+   "Curated annotations locate biological concepts in protein language models from layers to neurons",
+   "https://doi.org/10.64898/2026.11.19.767884",
+   "2026-11-20"
+  ],
+  [
+   "Protein language models complement, but do not replace, homology search for EC number prediction",
+   "https://doi.org/10.21203/rs.3.rs-11803377/v1",
+   "2026-11-23"
+  ],
+  [
+   "Distributed, Not Sparse: Decoder-Basis Geometry of Toxin-Related Directions in a Protein Language Model",
+   "https://doi.org/10.5281/zenodo.22681897",
+   "2026-09-09"
+  ],
+  [
+   "Towards Sparse Causal Features for Zero-shot Mutation Effect Prediction in a Protein Language Model",
+   "https://doi.org/10.64898/2026.08.28.747907",
+   "2026-09-03"
+  ],
+  [
+   "Capsid-specialized protein language models reveal higher-order viral architecture from sequence",
+   "https://doi.org/10.64898/2026.09.06.749605",
+   "2026-09-07"
+  ],
+  [
+   "Proteins need extra attention: improving the predictive power of protein language models on mutational datasets with hint tokens",
+   "https://doi.org/10.1093/nargab/lqaf128",
+   "2025-07-04"
+  ],
+  [
+   "Executable annotations of SAE features",
+   "https://doi.org/10.48550/arxiv.2612.29416",
+   "2026-12-17"
+  ],
+  [
+   "The Model as Microscope: Knowledge Discovery via Mechanistic Interpretability of Scientific Foundation Models",
+   "https://doi.org/10.2139/ssrn.6967579",
+   "2026-01-01"
+  ],
+  [
+   "How Much Information Is in a Biological Foundation Model? A Review of Capacity, Encoding, and the Limits of Learned Biological Knowledge",
+   "https://doi.org/10.2139/ssrn.7008860",
+   "2026-01-01"
+  ]
+ ]
+}

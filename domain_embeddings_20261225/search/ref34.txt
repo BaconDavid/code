@@ -1,0 +1,1 @@
+{"title": "PUFFIN: protein unit discovery with functional supervision", "doi": "10.1093/bioinformatics/btag265", "year": {"date-parts": [[2026, 7, 7]]}}

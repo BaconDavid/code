@@ -1,0 +1,10 @@
+50 random exact path and DP checks passed
+dev primary n 3864 k 1466 extraGroups 76 maxQuota 31 maxW 55 SF 2385 2398 fam 744 841
+dev auto n 3864 k 1475 extraGroups 77 maxQuota 31 maxW 55 SF 2376 2389 fam 747 841
+test primary n 11313 k 4614 extraGroups 242 maxQuota 39 maxW 54 SF 6663 6699 fam 2238 2491
+test auto n 11313 k 4616 extraGroups 242 maxQuota 39 maxW 54 SF 6661 6697 fam 2236 2489
+low-ID cross family pairs 90660 validated test
+all primary n 15177 k 6107 extraGroups 310 maxQuota 49 maxW 54 SF 9011 9070 fam 2986 3364
+all auto n 15177 k 6133 extraGroups 315 maxQuota 49 maxW 54 SF 8986 9044 fam 2980 3346
+low-ID cross family pairs 121512 validated all
+PASS

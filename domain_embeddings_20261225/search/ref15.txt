@@ -1,0 +1,1 @@
+{"title": "Scaling the profile of life by function with SPIN", "doi": "10.1093/bioadv/vbag064", "year": {"date-parts": [[2026, 2, 19]]}}

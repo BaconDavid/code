@@ -1,0 +1,210 @@
+1 2026 TEDlm: domain-centric protein language models for homology, contact, and function prediction.
+4 2026 CHISEL: Constructing Homology-Informed Splits for Evaluation and Learning
+5 2026 Comparative domain analysis of vertebrate proteomes identifies a conserved core domain signature spannin
+6 2026 OA-Pro: Learning Object-Aware Detection Head With Prompt Tuning for Domain Adaptive Object Detection.
+7 2026 Protein sequence domain annotation using a language model.
+11 2026 Hierarchy-Aware Protein Domain Similarity Learning Through Ranking and Distance Supervision.
+12 2026 MolEvolvR: A web-app for characterizing proteins using molecular evolution and phylogeny.
+13 2026 Massively parallel quantification and prediction of monomeric protein yield in Escherichia coli
+15 2026 Joint protein–DNA language modeling enables prediction and engineering of DNA recognition specificity
+16 2026 Massively parallel quantification and prediction of monomeric protein yield in  <i>Escherichia coli</i>
+17 2026 Domain-aware enzyme classification via multiple instance learning.
+18 2026 pepTrans: embedding-based transformer framework for multi-level peptide-protein interaction prediction.
+20 2026 Towards Automated Protein Family Annotation in SCOPe Using Protein Language Models.
+21 2026 VoroTIDE: Protein domain segmentation through independent hierarchical searches using Voronoi tessellati
+24 2026 Mechanistic classification of the AAA superfamily with protein language models
+25 2026 Fast and accurate construction of multiple sequence alignments from protein language embeddings with ARI
+26 2026 Interpretable Protein-Nucleic Acid Binding Site Prediction via Domain-Guided Multimodal Learning.
+28 2026 MolGlueBench reveals heterogeneous transfer of context gains across molecular-glue DC50 domains
+32 2026 Evaluation of protein sequence retrieval via protein language model embeddings and FAISS.
+34 2026 Integrating structural and biological evidence to rerank ESMFold2 protein-protein interactions
+36 2026 Deep learning coupled with scalable domain-specific structural validation expands RNA virus discovery fr
+38 2026 Calibrated structural homology transfer yields putative molecular functions for domains of unknown funct
+40 2026 Can AI Predict Publication? Multimodal Large Language Models and the Structural Determinants of Surgical
+41 2026 Protein Language Model Embeddings Recover Evolutionary and Functional Organization Across the Ras Superf
+44 2026 ContrasTED: contrastive domain embeddings for scalable remote homology classification
+49 2026 Protein language models and the long tail of functional diversity
+50 2026 Quality assessment of artificial intelligence responses in erectile dysfunction: a comparative study bas
+56 2026 Protein Language Model Embeddings Reveal Proteome-Scale Ortholog Divergence Relevant to Cross-Species Ph
+57 2026 High-resolution dissection of concept acquisition in different families of protein language models
+59 2026 TEDlm: domain-centric protein language models with optional structural pre-training
+61 2026 Discovery of a multifunctional chitinase-cellulase from Thermococcus chitonophagus with expanded polysac
+63 2026 DARMN: Domain-Aware Residual Feature Modulation Network for Multidomain Protein Dynamic Inter-Residue Co
+65 2026 LoMuS: low-rank adaptation with sequence multi-representation improves protein stability prediction.
+66 2026 Decoding viral protein sequences by large language models.
+67 2026 A novel transformer model of protein domains for viral taxonomy classification.
+68 2026 AlphaFind v2: similarity search in AlphaFold DB and TED domains across structural contexts.
+69 2026 Impaired gephyrin G-domain trimerization and phase separation in a patient with developmental epileptic 
+71 2026 Protein Language Model Embeddings Reveal Proteome-Scale Ortholog Divergence Relevant to Cross-Species Ph
+73 2026 Biological meaning in protein embedding space is resolution-dependent
+74 2026 DDI_single: Single-Sequence-Based Protein Domain Assembly
+76 2026 Sequence-independent protein domain detection and classification with PRISM
+77 2026 Protein language model embeddings recover evolutionary and functional organization across the Ras superf
+79 2026 Structural modularity of receptor-binding proteins underlies host-range strategy diversification in  <i>
+84 2026 Gene- and domain-aware calibration increases the clinical utility of variant effect predictors
+86 2026 MZSGO: multimodal zero-shot protein function annotation via evolutionary signals and textual semantics.
+89 2026 Cross-Attention Over RNA And Protein Sequences Enables Generalizable Interaction Prediction
+97 2026 VEFill: accurate and generalizable deep mutational scanning score imputation across protein domains.
+99 2026 AlphaFind v2: Similarity Search in AlphaFold DB and TED Domains across Structural Contexts
+100 2026 Evolutionary profile enhancement improves protein function annotation for remote homologs
+101 2026 Novel universal domain-centric method for protein classification.
+102 2026 Vector semantics of multidomain protein architectures.
+103 2026 Systematic discovery of bacterial anti-phage systems through a protein domain-centric strategy.
+104 2026 ESMRank reveals a transferable axis of protein mutational constraint from overlapping variant effect ass
+105 2026 Unlocking the secrets of SARS-CoV-2 nsp3 by combining experiments with AlphaFold2 domain prediction.
+106 2026 ProteoMapper: Alignment-Aware Identification and Quantitative Analysis of Contextual Motif–Domain Patter
+107 2026 Gene- and domain-aware calibration increases the clinical utility of variant effect predictors
+108 2026 ViralQuest: a user-friendly interactive pipeline for viral-sequences analysis and curation.
+109 2026 TM-Vec 2s: Accelerated Protein Remote Homology Detection
+110 2026 Multi-scale structural similarity embedding search across entire proteomes.
+111 2026 FusionPath: Gene fusion pathogenicity prediction using protein structural data and contextual protein em
+112 2026 Clinical and Cross-Domain Validation of an LLM-Guided, Literature-Based Gene Prioritization Framework
+116 2026 Impaired gephyrin G-domain trimerization and phase separation in a patient with developmental epileptic 
+117 2026 Emergence of Biological Structural Discovery in General-Purpose Language Models
+118 2026 Emergence of Biological Structural Discovery in General-Purpose Language Models
+119 2026 PRADA-DTI: A Prototype-Retrieval Augmented Domain-Adaptation Framework for Drug-Target Interaction Predi
+120 2026 Fast and accurate construction of multiple sequence alignments from protein language embeddings
+121 2026 The PROSITE database for protein families, domains, and sites.
+122 2026 eggNOG v7: phylogeny-based orthology predictions and functional annotations.
+124 2025 LoMuS: Low-Rank Adaptation with Multimodal Representations Improves Protein Stability Prediction
+125 2025 Deep multimodal learning for domain-level cognitive decline prediction in Alzheimer's disease.
+126 2025 Backbone NMR resonance assignments for the C2 domain of the Streptococcus mutans adhesin P1.
+129 2025 Exploring the Terra incognita of AI-based domain classifications.
+130 2025 Using evolutionary context to classify difficult protein folds.
+132 2025 Boosting AlphaFold protein tertiary structure prediction through MSA engineering and extensive model sam
+134 2025 Global Analysis of Aggregation Determinants in Small Protein Domains
+135 2025 Zero-shot segmentation using embeddings from a protein language model identifies functional regions in t
+137 2025 CATHe2: Enhanced CATH superfamily detection using ProstT5 and structural alphabets.
+138 2025 AFragmenter: schema-free, tuneable protein domain segmentation for AlphaFold protein structures.
+139 2025 Evolution of the Tri-PDZ Domain in PSD95 (DLG-4 Gene).
+142 2025 Rapid discovery of new-to-nature protein domains by novelty-first forcing of language models
+143 2025 SPAED: harnessing AlphaFold output for accurate segmentation of phage endolysin domains.
+144 2025 Proteins need extra attention: improving the predictive power of protein language models on mutational d
+145 2025 Compression of protein secondary structures enables ultra-fast and accurate structure searching
+147 2025 TransFactor-prediction of pro-viral SARS-CoV-2 host factors using a protein language model.
+148 2025 Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language m
+149 2025 ECOD: Classification of domains in AFDB Swiss-Prot structure predictions
+150 2025 FlatProt: 2D visualization eases protein structure comparison.
+152 2025 <i>ViralQuest</i>  : A user-friendly interactive pipeline for viral-sequences analysis and curation
+153 2025 INAB: identify nucleic acid binding domain via cross-modal protein language models and multiscale comput
+155 2025 Vector Semantics of Multidomain Protein Architectures
+156 2025 CATHe2: Enhanced CATH Superfamily Detection Using ProstT5 and Structural Alphabets
+157 2025 Boosting AlphaFold Protein Tertiary Structure Prediction through MSA Engineering and Extensive Model Sam
+159 2025 Boosting AlphaFold Protein Tertiary Structure Prediction through MSA Engineering and Extensive Model Sam
+161 2025 LucaPCycle: Illuminating microbial phosphorus cycling in deep-sea cold seep sediments using protein lang
+162 2025 VEFill: a model for accurate and generalizable deep mutational scanning score imputation across protein 
+163 2025 Foldclass and Merizo-search: scalable structural similarity search for single- and multi-domain proteins
+164 2025 SPAED: Harnessing AlphaFold Output for Accurate Segmentation of Phage Endolysin Domains
+165 2025 FlatProt: 2D visualization eases protein structure comparison
+166 2025 Aligning large language models and geometric deep models for protein representation.
+167 2025 Unified Deep Learning of Molecular and Protein Language Representations with T5ProtChem.
+169 2025 ToxDL 2.0: Protein toxicity prediction using a pretrained language model and graph neural networks.
+170 2025 Novel universal domain-centric method for protein classification
+171 2025 Zero-shot segmentation using embeddings from a protein language model identifies functional regions in t
+172 2025 Bridging multi-level gaps: Bidirectional reciprocal cycle framework for text-guided label-efficient segm
+173 2025 Multi-scale structural similarity embedding search across entire proteomes
+175 2025 TIPs-VF: An augmented vector-based representation for variable-length DNA fragments with sequence, lengt
+176 2025 Unlocking the Secrets of NSP3: AlphaFold2-assisted Domain Determination in SARS-CoV-2 Protein
+177 2025 Site-saturation mutagenesis of 500 human protein domains.
+178 2025 The Pfam protein families database: embracing AI/ML.
+179 2025 Predicting Protein Functions with Function-Aware Domain Embeddings Using Domain-PFP.
+180 2025 Domainator, a flexible software suite for domain-based annotation and neighborhood analysis, identifies 
+181 2024 Mixture of Experts Enable Efficient and Effective Protein Understanding and Design
+182 2024 Enhanced prediction of protein functional identity through the integration of sequence and structural fe
+183 2024 Natural Language Prompts Guide the Design of Novel Functional Protein Sequences
+184 2024 Structure-aware annotation of leucine-rich repeat domains.
+186 2024 Protein domain embeddings for fast and accurate similarity search.
+187 2024 Enhanced prediction of protein functional identity through the integration of sequence and structural fe
+189 2024 Improving prediction performance of general protein language model by domain-adaptive pretraining on DNA
+190 2024 Clustering protein functional families at large scale with hierarchical approaches.
+191 2024 Bridging the Gap between Sequence and Structure Classifications of Proteins with AlphaFold Models.
+192 2024 DepoScope: Accurate phage depolymerase annotation and domain delineation using large language models.
+193 2024 moPPIt:  <i>De Novo</i>  Generation of Motif-Specific and Functionally Active Peptide Binders via Discre
+194 2024 Protein stability prediction by fine-tuning a protein language model on a mega-scale dataset.
+196 2024 Illuminating microbial phosphorus cycling in deep-sea cold seep sediments using protein language models
+197 2024 DualNetGO: a dual network model for protein function prediction via effective feature selection.
+199 2024 Exploiting protein language model sequence representations for repeat detection
+200 2024 Protein sequence domain annotation using a language model
+201 2024 Chainsaw: protein domain segmentation with fully convolutional neural networks.
+202 2024 Site saturation mutagenesis of 500 human protein domains reveals the contribution of protein destabiliza
+203 2024 Domainator, a flexible software suite for domain-based annotation and neighborhood analysis, identifies 
+204 2024 Foldclass and Merizo-search: embedding-based deep learning tools for protein domain segmentation, fold r
+206 2024 Exploring structural diversity across the protein universe with The Encyclopedia of Domains
+207 2024 Sensitive remote homology search by local alignment of small positional embeddings from protein language
+208 2024 Fast protein structure searching using structure graph embeddings.
+210 2024 Identifying TAD-like domains on single-cell Hi-C data by graph embedding and changepoint detection.
+211 2024 Evaluating large language models for annotating proteins.
+212 2024 BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis.
+213 2024 Functional domain annotation by structural similarity.
+214 2024 DepoScope: accurate phage depolymerase annotation and domain delineation using large language models
+215 2023 Merizo: a rapid and accurate protein domain segmentation method using invariant point attention.
+216 2023 Multi-domain and complex protein structure prediction using inter-domain interactions from deep learning
+217 2023 DualNetGO: A Dual Network Model for Protein Function Prediction via Effective Feature Selection
+218 2023 Protein domain embeddings for fast and accurate similarity search
+219 2023 Protein Stability Prediction by Fine-tuning a Protein Language Model on a Mega-scale Dataset
+220 2023 Structure-Aware Annotation of Leucine-rich Repeat Domains
+221 2023 Domain-PFP allows protein function prediction using function-aware domain embedding representations.
+222 2023 Backbone NMR resonance assignments for the C terminal domain of the Streptococcus mutans adhesin P1.
+223 2023 Backbone NMR resonance assignments for the C terminal domain of the Streptococcus mutans adhesin P1
+224 2023 Comparative Structure Analysis of the Multi-Domain, Cell Envelope Proteases of Lactic Acid Bacteria.
+226 2023 Domain-PFP: Protein Function Prediction Using Function-Aware Domain Embedding Representations
+227 2023 Comparative Structure Analysis of the Multi-Domain, Cell Envelope Proteases of Lactic Acid Bacteria
+228 2023 Sensitive remote homology search by local alignment of small positional embeddings from protein language
+229 2023 Improving protein structure prediction with extended sequence similarity searches and deep-learning-base
+230 2023 Chainsaw: protein domain segmentation with fully convolutional neural networks
+231 2023 Generating interacting protein sequences using domain-to-domain translation.
+232 2023 CroMaSt: a workflow for assessing protein domain classification by cross-mapping of structural instances
+234 2023 TEMPROT: protein function annotation using transformers embeddings and homology search.
+236 2023 A Multimodal Protein Representation Framework for Quantifying Transferability Across Biochemical Downstr
+239 2023 Domain-based multi-domain protein and complex structure prediction using inter-domain interactions from 
+240 2023 Improving Protein Structure Prediction with Extended Sequence Similarity Searches and Deep-Learning-Base
+242 2023 The dcGO Domain-Centric Ontology Database in 2023: New Website and Extended Annotations for Protein Stru
+243 2023 Retrieved Sequence Augmentation for Protein Representation Learning
+244 2023 Merizo: a rapid and accurate domain segmentation method using invariant point attention
+245 2023 A unified approach to protein domain parsing with inter-residue distance matrix.
+246 2023 Functional domain annotation by structural similarity
+248 2023 CATHe: detection of remote homologues for CATH superfamilies using embeddings from protein language mode
+249 2023 Alignment-free estimation of sequence conservation for identifying functional sites using protein sequen
+250 2022 HydRA: Deep-learning models for predicting RNA-binding capacity from protein interaction association con
+251 2022 Fast protein structure searching using structure graph embeddings
+252 2022 Nearest neighbor search on embeddings rapidly identifies distant protein relations.
+254 2022 Collectively encoding protein properties enriches protein language models.
+255 2022 Improving Fake News Detection of Influential Domain via Domain- and Instance-Level Transfer
+256 2022 Nearest neighbor search on embeddings rapidly identifies distant protein relations
+257 2022 Res-Dom: predicting protein domain boundary from sequence using deep residual network and Bi-LSTM.
+258 2022 I-TASSER-MTD: a deep-learning-based platform for multi-domain protein structure and function prediction.
+259 2022 Redefining the architecture of ferlin proteins: Insights into multi-domain protein structure and functio
+261 2022 Multi-head attention-based U-Nets for predicting protein domain boundaries using 1D sequence features an
+262 2022 LOMETS3: integrating deep learning and profile alignment for advanced protein template recognition and f
+263 2022 Transfer learning in proteins: evaluating novel protein learned representations for bioinformatics tasks
+264 2022 Generating Interacting Protein Sequences using Domain-to-Domain Translation
+265 2022 Multi-head attention-based U-Nets for predicting protein domain boundaries using 1D sequence features an
+266 2022 Multi-Head Attention-based U-Nets for Predicting Protein Domain Boundaries Using 1D Sequence Features an
+267 2022 CATHe: Detection of remote homologues for CATH superfamilies using embeddings from protein language mode
+268 2022 MolEvolvR: A web-app for characterizing proteins using molecular evolution and phylogeny
+270 2022 Redefining the architecture of ferlin proteins: insights into multi-domain protein structure and functio
+271 2022 CPLM 4.0: an updated database with rich annotations for protein lysine modifications.
+273 2021 Protein Fold Recognition From Sequences Using Convolutional and Recurrent Neural Networks.
+275 2021 FoldHSphere: deep hyperspherical embeddings for protein fold recognition.
+276 2021 Modeling SARS-CoV-2 proteins in the CASP-commons experiment.
+279 2021 Protein structure prediction using deep learning distance and hydrogen-bonding restraints in CASP14.
+280 2021 TopDomain: Exhaustive Protein Domain Boundary Metaprediction Combining Multisource Information and Deep 
+285 2021 ToxDL: deep learning using primary structure and domain embeddings for assessing protein toxicity.
+286 2020 Predicting the Disease Risk of Protein Mutation Sequences With Pre-training Model.
+287 2020 Unification of the M/ORF3-related proteins points to a diversified role for ion conductance in pathogene
+288 2020 dom2vec: Capturing domain structure and function using self-supervision on protein domain architectures
+289 2020 Family-Specific Gains and Losses of Protein Domains in the Legume and Grass Plant Families.
+290 2020 Domain-centric database to uncover structure of minimally characterized viral genomes.
+291 2020 FUpred: detecting protein domains through deep-learning-based contact map prediction.
+292 2020 On the polarization of ligands by proteins.
+293 2020 Prediction of inter-fractional radiotherapy dose plans with domain translation in spatiotemporal embeddi
+294 2020 dom2vec: Unsupervised protein domain embeddings capture domains structure and function providing data-dr
+296 2020 The MULTICOM Protein Structure Prediction Server Empowered by Deep Learning and Contact Distance Predict
+297 2019 DNN-Dom: predicting protein domain boundary from sequence alone by deep neural network.
+298 2019 Protein structure prediction using multiple deep neural networks in the 13th Critical Assessment of Prot
+299 2019 Learning a functional grammar of protein domains using natural language word embedding techniques.
+300 2019 Deep-learning contact-map guided protein structure prediction in CASP13.
+303 2019 Towards region-specific propagation of protein functions.
+304 2019 Inferring Protein Domain Semantic Roles Using word2vec
+305 2019 DeepDom: Predicting protein domain boundary from sequence alone using stacked bidirectional LSTM.
+306 2018 Towards region-specific propagation of protein functions

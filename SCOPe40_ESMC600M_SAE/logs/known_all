@@ -1,0 +1,25 @@
+   method    condition        P        R      hit  known
+    Mix-L knownDiffFam 0.579038 0.254125 0.891417 4884.5
+    Mix-L    knownOnly 0.333706 0.167846 0.686476 4884.5
+Repset-ID knownDiffFam 0.581769 0.245852 0.897529 4932.3
+Repset-ID    knownOnly 0.341612 0.168517 0.698049 4932.3
+ SAEjoint knownDiffFam 0.558648 0.232242 0.889467 4870.0
+ SAEjoint    knownOnly 0.375293 0.178569 0.777633 4870.0
+ sameQ_FF knownDiffFam 0.583355 0.259624 0.907672 4940.0
+ sameQ_FF    knownOnly 0.407802 0.207437 0.821847 4940.0
+ sameQ_FL knownDiffFam 0.562289 0.237894 0.897269 4891.0
+ sameQ_FL    knownOnly 0.394538 0.193698 0.810143 4891.0
+   condition metric   method  baseline    delta       lo       hi
+         all      P sameQ_FF Repset-ID  0.05623  0.02949  0.08197
+         all      R sameQ_FF Repset-ID  0.03408  0.01759  0.05466
+         all    hit sameQ_FF Repset-ID  0.12367  0.06039  0.18727
+knownDiffFam      P sameQ_FF Repset-ID  0.00159 -0.01711  0.01939
+knownDiffFam      R sameQ_FF Repset-ID  0.01377 -0.00080  0.02933
+knownDiffFam    hit sameQ_FF Repset-ID  0.01014 -0.01036  0.02933
+   knownOnly      P sameQ_FF Repset-ID  0.06619  0.03072  0.10471
+   knownOnly      R sameQ_FF Repset-ID  0.03892  0.01869  0.06438
+   knownOnly    hit sameQ_FF Repset-ID  0.12380  0.06756  0.18321
+  remoteOnly      P sameQ_FF Repset-ID -0.01992 -0.03966 -0.00053
+  remoteOnly      R sameQ_FF Repset-ID  0.01081 -0.00409  0.02639
+  remoteOnly    hit sameQ_FF Repset-ID  0.00767 -0.01221  0.02697
+PASS all

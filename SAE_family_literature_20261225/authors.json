@@ -1,0 +1,268 @@
+[
+ {
+  "doi": "10.1093/bib/bbag637",
+  "title": "G4SAINT enables interpretable prediction of RNA G-quadruplex binding proteins across the human proteome via domain-guided learning.",
+  "date": "2026-11-01",
+  "authors": [
+   "Weng N",
+   "Xiong D",
+   "Shu H",
+   "Tao T",
+   "Sun X"
+  ]
+ },
+ {
+  "doi": "10.1093/bioinformatics/btag685",
+  "title": "Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction.",
+  "date": "2026-10-01",
+  "authors": [
+   "Murakami T",
+   "Hashidate Y",
+   "Matsunaga Y"
+  ]
+ },
+ {
+  "doi": "10.1093/bioinformatics/btag923",
+  "title": "Mechanistic interpretability of antibody language models using sparse autoencoders.",
+  "date": "2026-11-01",
+  "authors": [
+   "Haque R",
+   "Turnbull OM",
+   "Parsan A",
+   "Parsan N",
+   "Yang JJ",
+   "Beukenhorst AL",
+   "Deane CM"
+  ]
+ },
+ {
+  "doi": "10.1038/s41467-026-77333-2",
+  "title": "Unsupervised discovery of functional sequence patterns from protein language model with MotifAE.",
+  "date": "2026-09-02",
+  "authors": [
+   "Hou C",
+   "Liu D",
+   "Shen Y"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.12.11.773404",
+  "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+  "date": "2026-12-14",
+  "authors": [
+   "Hameedi MA",
+   "Martinez ZA",
+   "Schaus L",
+   "Thomson M",
+   "Mayo SL"
+  ]
+ },
+ {
+  "doi": "10.21203/rs.3.rs-11803377/v1",
+  "title": "Protein language models complement, but do not replace, homology search for EC number prediction",
+  "date": "2026-11-23",
+  "authors": [
+   "Zhang X",
+   "Reloj JR"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.11.19.767884",
+  "title": "Curated annotations locate biological concepts in protein language models from layers to neurons",
+  "date": "2026-11-20",
+  "authors": [
+   "Hallee L",
+   "Gleghorn JP"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.09.27.754758",
+  "title": "Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints",
+  "date": "2026-10-02",
+  "authors": [
+   "Zhu W",
+   "Wang S",
+   "Liu X",
+   "Xue Y",
+   "Shen H",
+   "Chen B",
+   "Pan X"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.08.28.747907",
+  "title": "Towards Sparse Causal Features for Zero-shot Mutation Effect Prediction in a Protein Language Model",
+  "date": "2026-09-03",
+  "authors": [
+   "Mohanty S",
+   "Phutela M",
+   "Green AG"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.08.20.746077",
+  "title": "Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins",
+  "date": "2026-08-21",
+  "authors": [
+   "Kulikova AV",
+   "Bookout AL",
+   "Koch TL",
+   "Safavi-Hemami H"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.07.31.742035",
+  "title": "PLMView: collaborative protein language model representations for fast and scalable specialized protein function inference",
+  "date": "2026-08-05",
+  "authors": [
+   "Pho V",
+   "Bianchi AN",
+   "Scarsini M",
+   "Bowler C",
+   "Carbone A"
+  ]
+ },
+ {
+  "doi": "10.1073/pnas.2506316122",
+  "title": "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
+  "date": "2025-08-19",
+  "authors": [
+   "Gujral O",
+   "Bafna M",
+   "Alm E",
+   "Berger B"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.05.29.727021",
+  "title": "Mechanistic Interpretability for Protein Language Models: A Validation Framework",
+  "date": "2026-06-02",
+  "authors": [
+   "Chon P",
+   "Andreopoulos WB"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.05.12.724472",
+  "title": "Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models",
+  "date": "2026-05-15",
+  "authors": [
+   "Wang M",
+   "Yuan M",
+   "Vasilakos AV",
+   "He Y",
+   "Ren Z"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.05.12.724593",
+  "title": "Structure tokens sharpen the feature vocabulary of protein language models",
+  "date": "2026-05-14",
+  "authors": [
+   "Steenwyk JL"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.06.03.729735",
+  "title": "Language Modeling Materializes a World Model of Protein Biology",
+  "date": "2026-06-04",
+  "authors": [
+   "Candido S",
+   "Hayes T",
+   "Derry A",
+   "Rao R",
+   "Lin Z",
+   "Verkuil R",
+   "Wu BZ",
+   "Lee JS",
+   "Bruguera ES",
+   "Keval JA",
+   "Kopylov M",
+   "Pak JE",
+   "Wu W",
+   "Thomas N",
+   "Mataraso S",
+   "Hsu A",
+   "Trotman-Grant AC",
+   "Fatras K",
+   "dos Santos Costa A",
+   "Badkundri R",
+   "Akın H",
+   "Oktay D",
+   "Deaton J",
+   "Montabana E",
+   "Sitwala H",
+   "Yu Y",
+   "Wiggert M",
+   "Carlin DA",
+   "Goering AW",
+   "Blazejewski T",
+   "Sandora M",
+   "Hla M",
+   "Jia TZ",
+   "Kloker LH",
+   "Sofroniew NJ",
+   "Uehara M",
+   "Pannu J",
+   "Bachas S",
+   "Liu DS",
+   "Sercu T",
+   "Rives A"
+  ]
+ },
+ {
+  "doi": "10.64898/2026.03.04.709491",
+  "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+  "date": "2026-03-06",
+  "authors": [
+   "Makus YV",
+   "Orlov AV",
+   "Ashniev GA",
+   "Nikitin PI",
+   "Orlova NN"
+  ]
+ },
+ {
+  "doi": "10.1038/s41592-025-02836-7",
+  "title": "InterPLM: discovering interpretable features in protein language models via sparse autoencoders.",
+  "date": "2025-09-29",
+  "authors": [
+   "Simon E",
+   "Zou J"
+  ]
+ },
+ {
+  "doi": "10.1101/2025.08.22.671739",
+  "title": "Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models",
+  "date": "2025-08-28",
+  "authors": [
+   "Nainani J",
+   "Reimer BM",
+   "Watts C",
+   "Jensen D",
+   "Green AG"
+  ]
+ },
+ {
+  "doi": "10.1101/2025.10.02.680154",
+  "title": "Towards functional annotation with latent protein language model features",
+  "date": "2025-10-04",
+  "authors": [
+   "Silberg J",
+   "Simon E",
+   "Zou J"
+  ]
+ },
+ {
+  "doi": "10.1101/2025.02.06.636901",
+  "title": "From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",
+  "date": "2025-02-08",
+  "authors": [
+   "Adams E",
+   "Bai L",
+   "Lee M",
+   "Yu Y",
+   "AlQuraishi M"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+bioRxiv preprint doi: https://doi.org/10.64898/2026.05.29.727021; this version posted June 2, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made
+available under a CC-BY 4.0 International license.
+
+Mechanistic Interpretability for Protein Language
+Models: A Validation Framework
+William B. Andreopoulos
+Department of Computer Science
+San Jose State University
+william.andreopoulos@sjsu.edu
+
+Paul Chon
+Department of Computer Science
+San Jose State University
+paul.chon@sjsu.edu
+
+Abstract
+Protein language models (PLMs) are shown to be powerful predictors of
+protein structure and function but their internal mechanisms remain poorly
+understood. Recent mechanistic interpretability methods have decomposed PLM
+representations into interpretable features, but they have not combined methods on
+a single biologically meaningful task. This paper tests whether an InterPLM sparse
+autoencoder and ProtoMech cross-layer transcoder can discover features in ESM-2
+(6 layers, 8M) that can mainly discriminate between Class A β-lactamase and
+Class B β-lactamase with class C and D used as more challenging comparisons.
+The main goal is to find distinct features for Class A β-lactamase that are not
+shared by other classes. We find that both methods find distinct features for Class
+A β-lactamase, but the cross-layer transcoders show that the concepts for Class A
+β-lactamase seems to be distributed among nodes such as in layer 4 and 6 rather
+than one node. We also showcase a validation framework to prevent overclaiming
+the role of a node, and we use it to show that several strong nodes fail in some
+stages of the framework meaning that they cannot be the sole node that defines
+Class A β-lactamase.
+
+1 Introduction
+1.1 The Challenge of Antimicrobial Resistance
+Antib

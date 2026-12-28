@@ -1,0 +1,1 @@
+{"title": "Domain-PFP allows protein function prediction using function-aware domain embedding representations", "doi": "10.1038/s42003-023-05476-9", "year": {"date-parts": [[2023, 10, 31]]}}

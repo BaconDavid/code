@@ -1,0 +1,25 @@
+Brieﬁngs in Bioinformatics, 2026, 27, bbag637
+https://doi.org/10.1093/bib/bbag637
+Published: 19 November 2026
+Problem Solving Protocol
+
+G4SAINT enables interpretable prediction of RNA G-quadruplex
+binding proteins across the human proteome via domain-guided
+learning
+Nan Weng, Dapeng Xiong, Huiling Shu, Tiantong Tao, Xiao Sun *
+State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University
+Road, Jiangning Distric, Nanjing, Jiangsu 211189, China
+*Corresponding author. State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric,
+Nanjing, Jiangsu 211189, China. E-mail: xsun@seu.edu.cn
+
+•••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+Abstract
+RNA G-quadruplexes (RG4s) are noncanonical four-stranded RNA structures that regulate post-transcriptional processes and are linked to
+multiple diseases, yet identifying their binding proteins remains experimentally challenging and computationally limited. Here, we present
+G4SAINT, a deep learning framework that predicts RG4-binding potential directly from protein sequence, structural, and domain-guided
+features. G4SAINT integrates residue-level embeddings from protein language models with graph neural networks and domain-guided
+attention to capture complementary signals across modalities. Across multiple benchmarks, G4SAINT outperforms existing approaches
+and accurately highlights regions associated with RG4 recognition. By leveraging multi-task learning across related binding prediction
+tasks, it enables scalable application to large, uncharacterized human proteomes. Overall, G4SAINT provides a robust and extensible
+approach for systematic discovery of RG4-binding protein

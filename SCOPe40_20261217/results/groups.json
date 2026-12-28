@@ -1,0 +1,37 @@
+{
+  "MM": {
+    "algo": "MM",
+    "hh": 90,
+    "cov": 0.5
+  },
+  "HH": {
+    "algo": "HH",
+    "hh": 95,
+    "cov": 0.35,
+    "graph": "cc"
+  },
+  "PLM": {
+    "algo": "PLM",
+    "hh": 90,
+    "cov": 0.5,
+    "layer": "26",
+    "add": 0.75,
+    "graph": 0.1
+  },
+  "HH+PLM": {
+    "algo": "HH+PLM",
+    "hh": 95,
+    "cov": 0.35,
+    "graph": "cc",
+    "layer": "26",
+    "weak": 40,
+    "sim": 0.5,
+    "add": 1.1
+  },
+  "HH matched": {
+    "algo": "HH",
+    "hh": 95,
+    "cov": 0.35,
+    "graph": "cc"
+  }
+}

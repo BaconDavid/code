@@ -1,0 +1,1 @@
+{"title": "DomDiff: protein family and domain annotation via diffusion model and ESM2 embedding", "doi": "10.1101/2025.10.28.685005", "year": {"date-parts": [[2025, 10, 28]]}}

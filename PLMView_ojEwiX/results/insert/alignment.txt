@@ -1,0 +1,19 @@
+g=0 pairs=8 gaps=3 runs=1
+ACD---EFGHI
+ACDWWWEFGHI
+
+g=0.05 pairs=8 gaps=3 runs=1
+ACD---EFGHI
+ACDWWWEFGHI
+
+g=0.1 pairs=8 gaps=3 runs=1
+ACD---EFGHI
+ACDWWWEFGHI
+
+g=0.2 pairs=8 gaps=3 runs=1
+ACD---EFGHI
+ACDWWWEFGHI
+
+g=0.5 pairs=8 gaps=3 runs=1
+ACD---EFGHI
+ACDWWWEFGHI

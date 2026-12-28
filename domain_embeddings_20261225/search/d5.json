@@ -1,0 +1,287 @@
+{
+ "query": "(TITLE_ABS:\"homology search\" OR TITLE_ABS:\"protein search\" OR TITLE_ABS:\"homology detection\" OR TITLE_ABS:\"remote homology\" OR TITLE_ABS:\"sequence similarity search\") AND (TITLE_ABS:domain* OR TITLE_ABS:\"local alignment\" OR TITLE_ABS:\"local similarity\") AND (TITLE_ABS:\"language model\" OR TITLE_ABS:\"language models\" OR TITLE_ABS:\"embedding\" OR TITLE_ABS:\"embeddings\" OR TITLE_ABS:\"contrastive learning\")",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22homology+search%22+OR+TITLE_ABS%3A%22protein+search%22+OR+TITLE_ABS%3A%22homology+detection%22+OR+TITLE_ABS%3A%22remote+homology%22+OR+TITLE_ABS%3A%22sequence+similarity+search%22%29+AND+%28TITLE_ABS%3Adomain%2A+OR+TITLE_ABS%3A%22local+alignment%22+OR+TITLE_ABS%3A%22local+similarity%22%29+AND+%28TITLE_ABS%3A%22language+model%22+OR+TITLE_ABS%3A%22language+models%22+OR+TITLE_ABS%3A%22embedding%22+OR+TITLE_ABS%3A%22embeddings%22+OR+TITLE_ABS%3A%22contrastive+learning%22%29%29+AND+FIRST_PDATE%3A%5B2018-01-01+TO+2026-12-25%5D&resultType=core&pageSize=500&format=json",
+ "total": 28,
+ "records": [
+  {
+   "title": "Evaluation of protein sequence retrieval via protein language model embeddings and FAISS.",
+   "doi": "10.1016/j.compbiolchem.2026.109411",
+   "pmcid": null,
+   "id": "42826574",
+   "firstPublicationDate": "2026-09-25",
+   "authorString": "Wu C, Zhang H, Chen L.",
+   "abstractText": "Protein sequence similarity search underpins function annotation, evolutionary analysis, and metagenomic mining, yet conventional alignment-based methods face two persistent difficulties. First, their computational cost grows linearly with database size, making them impractical for billion-scale repositories. Second, their sensitivity declines below 30% sequence identity (the \"twilight zone\"), limiting remote homolog detection. Protein language models (PLMs) produce evolutionarily informative embeddings through self-supervised learning; however, the systematic integration of PLM embeddings with vector search into online retrieval services, together with experimental characterisation across model variants and index types, has received limited attention. We present ProtFaiss, combining ESM2 embeddings with FAISS approximate nearest neighbour search. On SCOPe40, we evaluate classification accuracy, ranking quality, remote homology sensitivity, retrieval speed, and storage footprint. Ablations spanning index type, model capacity, database scale, pooling strategy, and layer selection characterise the design space. ProtFaiss vector search completes in ∼0.02ms per query - roughly 3×10<sup>5</sup>-fold faster than a BLASTp database scan - and, including ESM2 encoding, the end-to-end latency is ∼30ms, approximately 200-fold faster than BLASTp. ProtFaiss achieves remote homology sensitivity of 7.7% (BLASTp: 6.7%), concentrated in the 15%-25% identity range. A notable finding is that intermediate Transformer layers substantially outperform the final layer: ESM2-650M layer 22 achieves Recall@10 of 0.780, compared with 0.431 for the final layer, suggesting later layers trade global semantic signal for local structural detail. A learned attention-pooling analysis and a preliminary Flat-index evaluation on multi-domain Swiss-Prot proteins further qualify this interpretation: learned pooling partially recovers final-layer performance, whereas intermediate layers remain advantageous in both evaluations. These results support the feasibility of PLM-based retrieval for large-scale protein search; however, generalisability is constrained by the single-domain benchmark.",
+   "journalTitle": null
+  },
+  {
+   "title": "Towards Automated Protein Family Annotation in SCOPe Using Protein Language Models.",
+   "doi": "10.1177/11779322261501059",
+   "pmcid": "PMC13775224",
+   "id": "43047851",
+   "firstPublicationDate": "2026-10-21",
+   "authorString": "Traseira M, Abbass J.",
+   "abstractText": "The SCOP and CATH databases are publicly available resources that provide hierarchical annotations describing the structural and evolutionary relationships of protein domains. While considerable effort has been devoted to developing AI-based approaches for large-scale annotation within CATH, comparable developments for SCOPe remain relatively limited. CATHe and its successor CATHe2 have recently demonstrated the effectiveness of protein language model (pLM) embeddings combined with feed-forward neural networks for remote homology detection and superfamily classification in CATH. In this work, we adapt the CATHe2 framework to the SCOPe hierarchy and investigate its ability to perform protein family classification using amino acid sequences alone. Experiments were conducted on the ASTRAL SCOPe 2.08 dataset comprising 15,177 domains filtered at a maximum sequence identity of 40%. The proposed approach achieved F1-scores of 80.6% ±2.9% and 68.5% ±2.1% on the Top50 and Top1000 family classification tasks, respectively. When considering all 2,158 families containing at least two domains, an F1-score of 58.0% ±1.6% was obtained. These results demonstrate that pLM-based embeddings can effectively capture family-level relationships within SCOPe despite the challenging remote homology setting and the limited number of training examples available for many families, providing a promising step toward large-scale automated annotation of SCOPe domains.",
+   "journalTitle": null
+  },
+  {
+   "title": "ContrasTED: contrastive domain embeddings for scalable remote homology classification",
+   "doi": "10.64898/2026.08.28.747864",
+   "pmcid": null,
+   "id": "PPR1312690",
+   "firstPublicationDate": "2026-09-03",
+   "authorString": "Miller D, Bordin N, Jeyananthan J, Waman V, Heinzinger M, Orengo C.",
+   "abstractText": "Protein structure prediction has expanded structural databases to hundreds of millions of domains. Classifying these domains into homologous superfamilies reveals evolutionary and functional relationships that can persist despite low sequence similarity. As the size of structural databases continues to grow, homology classification requires methods that combine scalability with accuracy. Here we present ContrasTED, which uses CATH-supervised center-contrastive learning to project structure-aware embeddings into a domain-level metric space for nearest-centroid superfamily assignment. On a sequence-filtered S20 benchmark (  n = 1,028), superfamily assignment accuracy reached 92.9% (1-NN) and 91.4% (nearest centroid), exceeding sequence search, profile HMMs, Foldseek, and a classifier trained on embeddings. The learned latent space separates superfamilies while retaining structural information below 20% sequence identity, with the largest gains among sparsely represented superfamilies. ContrasTED produces 4.67 million new candidate assignments across 3,796 superfamilies in The Encyclopedia of Domains (TED), extending annotation coverage beyond previous structure-based methods.",
+   "journalTitle": null
+  },
+  {
+   "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction.",
+   "doi": "10.1093/bioinformatics/btag948",
+   "pmcid": null,
+   "id": "43204444",
+   "firstPublicationDate": "2026-12-17",
+   "authorString": "Wei T, Kandathil SM, Buchan DWA, Jones DT.",
+   "abstractText": "<h4>Motivation</h4>Protein domains are the structural and evolutionary units of the proteome, the level at which fold and molecular function are most naturally realised. Conventional protein language models pretrain on full-length sequences that interleave domains with non-domain regions such as linkers and disordered segments, potentially diluting the domain-level signals in the representations.<h4>Results</h4>We present TEDlm, pretrained on domain segments with a masked-language training objective, and TEDlm3D, which adds a Cα distance-guided contact loss obtained from the AlphaFold models. On CATH S40 remote-homology detection, a 650M parameter TEDlm model reaches AUROC1 0.28, exceeding the larger ESM2 3B model. For this same task, TEDlm3D 1.3B reaches 0.50 at the final layer and, after cross-validated layer selection, exceeds Foldseek (0.61 vs 0.52) using sequence alone. Intermediate-layer embeddings carry the richest structural signal across the zero-shot pLMs. Attention-map and categorical Jacobian probes confirm that contacts are encoded in the representations themselves. TEDlm also improves zero-shot molecular function prediction over ESM2. Together, these results establish domain-centric pretraining as a route to compact protein language models that capture fold and function.<h4>Availability and implementation</h4>Python code for model inference and benchmarking is available at https://github.com/psipred/tedlm under the Apache-2.0 licence. The weights plus a versioned snapshot of the repository corresponding to this publication are at https://zenodo.org/records/20814105.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+   "journalTitle": null
+  },
+  {
+   "title": "TM-Vec 2s: Accelerated Protein Remote Homology Detection",
+   "doi": "10.64898/2026.02.05.704073",
+   "pmcid": null,
+   "id": "PPR1224680",
+   "firstPublicationDate": "2026-02-09",
+   "authorString": "Keluskar A, Batra P, Bezshapkin V, Morton JT, Zhu Q.",
+   "abstractText": "Understanding protein function is an essential aspect of many biological applications. The exponential growth of protein sequence data has created a critical throughput bottleneck for structural homology detection: While billions of protein sequences have been identified from DNA sequencing data, the number of protein folds underlying biology is surprisingly limited, likely numbering tens of thousands. The “sequence-fold gap” limits the success of functional annotation methods that rely on sequence homology, especially for newly sequenced genomes. TM-Vec is a deep learning architecture that can predict TM-scores as a metric of structural similarity directly from sequence pairs, bypassing true structural alignment. However, the computational demands of its protein language model (PLM) embeddings create a significant bottleneck for large-scale database searches. In this work we present TM-Vec 2s, a highly efficient model created through distillation from a foundational teacher model. Benchmarks on the CATH and SCOPe domains for large-scale database queries showed that TM-Vec 2s is 185× faster than the original TM-Vec, while achieving higher TM-score prediction accuracy. It is even more efficient than the structure-informed search implemented in Foldseek, while showing strong competition in identifying remote homology between protein molecules. TM-Vec 2s significantly expands scalable, efficient exploration of protein structural homology space.",
+   "journalTitle": null
+  },
+  {
+   "title": "TEDlm: domain-centric protein language models with optional structural pre-training",
+   "doi": "10.64898/2026.07.09.737428",
+   "pmcid": null,
+   "id": "PPR1279196",
+   "firstPublicationDate": "2026-07-13",
+   "authorString": "Wei T, Kandathil SM, Buchan DWA, Jones DT.",
+   "abstractText": "Conventional protein language models are pretrained on full-length sequences that interleave multiple domains with linkers and disordered regions, diluting fold-specific signals. Our approach pretrains masked language models on structurally-defined domain segments from The Encyclopedia of Domains. TEDlm learns from domain sequences alone with a standard MLM objective, while its variant TEDlm3D adds a Cα distance-guided contact loss that supervises the attention maps. On CATH S40 remote-homology detection (<40% identity), the domain-centric pretraining has a bigger effect than model scale: at the final layer, a 650M-parameter TEDlm achieves an AUROC1 of 0.28 compared to 0.22 for ESM2 3B, whereas TEDlm3D reaches 0.50, approaching the structure-based search tool Foldseek (0.53) from sequence alone at inference. Attention-map and categorical Jacobian probes show that the contact signal is encoded in the model representations themselves, not only in a trained output head. TEDlm variants also substantially improve zero-shot Molecular Function prediction over ESM2, while matching it on various biophysical property tasks, indicating that signals are largely domain-intrinsic. Together, these results position domain-centric pretraining as a route to compact, structurally informed protein language models.",
+   "journalTitle": null
+  },
+  {
+   "title": "Calibrated structural homology transfer yields putative molecular functions for domains of unknown function in four model proteomes",
+   "doi": "10.64898/2026.09.11.750891",
+   "pmcid": null,
+   "id": "PPR1320789",
+   "firstPublicationDate": "2026-09-16",
+   "authorString": "Pannu JS, Green K, Vedanayagam J.",
+   "abstractText": "Improvements in computational protein structure prediction have enabled searches for remote homologs of proteins whose molecular function remain unknown. However, the reliability of functional annotations from such searches has not been systematically quantified. In this study, we assembled a time-split benchmark from Pfam families annotated as domains of unknown function (DUFs) in Pfam 28.0 and were subsequently assigned a function in the current release (Pfam 38.0). These retrospective-DUFs provide ground truth for assessing functional annotation from remote homology searches. In our benchmark analysis, we paired retrospective-DUFs with a difficulty-matched arm from known domains to distinguish query difficulty from the method’s performance. Across four model proteomes (yeast,  C. elegans ,  Drosophila , and mice), Foldseek searches against AlphaFold/Swiss-Prot, PDB100, and CATH50 recovered the later-assigned function for 15.9% of retrospective DUF queries, compared with 30.1% of matched known-domain queries, after masking for self-family and self-clan level hits to remove circularity. At a fixed confidence cut-off (qTM ≥ 0.5), 55.4% of informative calls on retrospective DUFs were incorrect, establishing an error model for prospective use. Furthermore, in our comparison of tools for homology searches, Foldseek outperformed MMseq2-based sequence search but was not statistically separable from the ESM-2 protein language model embedding baseline. Applying the calibrated structural homology search pipeline to 296 currently unannotated DUF queries in Pfam 38.0 yielded 50 confident, specific functional assignments. We provide the benchmark and ranked candidates as a resource to facilitate functional studies.",
+   "journalTitle": null
+  },
+  {
+   "title": "Natural Language Prompts Guide the Design of Novel Functional Protein Sequences",
+   "doi": "10.1101/2024.11.11.622734",
+   "pmcid": null,
+   "id": "PPR938184",
+   "firstPublicationDate": "2024-11-11",
+   "authorString": "Praljak N, Yeh H, Moore M, Socolich M, Ranganathan R, Ferguson AL.",
+   "abstractText": "The advent of natural language interaction with machines has ushered in new innovations in text-guided generation of images, audio, video, and more. In this arena, we introduce  Bio logical  M ulti-  M odal  M odel (  BioM3 ), as a novel framework for designing functional proteins via natural language prompts. This framework integrates natural language with protein design through a three-stage process: aligning protein and text representations in a joint embedding space learned using contrastive learning, refinement of the text embeddings, and conditional generation of protein sequences via a discrete autoregressive diffusion model. BioM3 synthe-sizes protein sequences with detailed descriptions of the protein structure, lineage, and function from text annotations to enable the conditional generation of novel sequences with desired attributes through natural language prompts. We present  in silico validation of the model predictions for subcellular localization prediction, reaction classification, remote homology detection, scaffold in-painting, and structural plausibility, and  in vivo and  in vitro experimental tests of natural language prompt-designed synthetic analogs of Src-homology 3 (SH3) domain proteins that mediate signaling in the Sho1 osmotic stress response pathway in baker’s yeast. BioM3 possesses state-of-the-art performance in zero-shot prediction and homology detection tasks, and generates proteins with native-like tertiary folds and wild-type levels of experimentally assayed function.",
+   "journalTitle": null
+  },
+  {
+   "title": "Fast protein structure searching using structure graph embeddings.",
+   "doi": "10.1093/bioadv/vbaf042",
+   "pmcid": "PMC11974391",
+   "id": "40196750",
+   "firstPublicationDate": "2024-03-05",
+   "authorString": "Greener JG, Jamali K.",
+   "abstractText": "Comparing and searching protein structures independent of primary sequence has proved useful for remote homology detection, function annotation, and protein classification. Fast and accurate methods to search with structures will be essential to make use of the vast databases that have recently become available, in the same way that fast protein sequence searching underpins much of bioinformatics. We train a simple graph neural network using supervised contrastive learning to learn a low-dimensional embedding of protein domains.<h4>Availability and implementation</h4>The method, called Progres, is available as software at https://github.com/greener-group/progres and as a web server at https://progres.mrc-lmb.cam.ac.uk. It has accuracy comparable to the best current methods and can search the AlphaFold database TED domains in a 10th of a second per query on CPU.",
+   "journalTitle": null
+  },
+  {
+   "title": "Emergence of Biological Structural Discovery in General-Purpose Language Models",
+   "doi": "10.21203/rs.3.rs-8507849/v1",
+   "pmcid": null,
+   "id": "PPR1141056",
+   "firstPublicationDate": "2026-01-08",
+   "authorString": "Wang L.",
+   "abstractText": "<title>Abstract</title>  <p>Large language models (LLMs) are evolving into engines for scientific discovery, yet the assumption that biological understanding requires domain-specific pre-training remains unchallenged. Here, we report that general-purpose LLMs possess an emergent capability for biological structural discovery. First, we demonstrate that a small-scale GPT-2, fine-tuned solely on English paraphrasing, achieves ~84% zero-shot accuracy in protein homology detection, where network-based interpretability confirms a deep structural isomorphism between human language and the language of life. Scaling to massive models (e.g., Qwen-3) reveals a phase transition, achieving near-perfect accuracy (~100%) on standard tasks while maintaining 75% precision on specially constructed remote homology datasets. Chain-of-Thought interpretability reveals that these models transcend simple sequence alignment, leveraging implicit structural knowledge to perform reasoning akin to \"mental folding.\" We formalize this cross-modal universality through the BioPAWS benchmark. Our work establishes a minimalist paradigm for AI for Science, proving that abstract logical structures distilled from human language constitute a powerful cognitive prior for decoding the complex syntax of biology.</p>",
+   "journalTitle": null
+  },
+  {
+   "title": "Sensitive remote homology search by local alignment of small positional embeddings from protein language models.",
+   "doi": "10.7554/elife.91415",
+   "pmcid": "PMC10942778",
+   "id": "38488154",
+   "firstPublicationDate": "2024-03-15",
+   "authorString": "Johnson SR, Peshwa M, Sun Z.",
+   "abstractText": "Accurately detecting distant evolutionary relationships between proteins remains an ongoing challenge in bioinformatics. Search methods based on primary sequence struggle to accurately detect homology between sequences with less than 20% amino acid identity. Profile- and structure-based strategies extend sensitive search capabilities into this twilight zone of sequence similarity but require slow pre-processing steps. Recently, whole-protein and positional embeddings from deep neural networks have shown promise for providing sensitive sequence comparison and annotation at long evolutionary distances. Embeddings are generally faster to compute than profiles and predicted structures but still suffer several drawbacks related to the ability of whole-protein embeddings to discriminate domain-level homology, and the database size and search speed of methods using positional embeddings. In this work, we show that low-dimensionality positional embeddings can be used directly in speed-optimized local search algorithms. As a proof of concept, we use the ESM2 3B model to convert primary sequences directly into the 3D interaction (3Di) alphabet or amino acid profiles and use these embeddings as input to the highly optimized Foldseek, HMMER3, and HH-suite search algorithms. Our results suggest that positional embeddings as small as a single byte can provide sufficient information for dramatically improved sensitivity over amino acid sequence searches without sacrificing search speed.",
+   "journalTitle": null
+  },
+  {
+   "title": "Sensitive remote homology search by local alignment of small positional embeddings from protein language models",
+   "doi": "10.1101/2023.07.26.550718",
+   "pmcid": null,
+   "id": "PPR699627",
+   "firstPublicationDate": "2023-07-29",
+   "authorString": "Johnson SR, Peshwa M, Sun Z.",
+   "abstractText": "Accurately detecting distant evolutionary relationships between proteins remains an ongoing challenge in bioinformatics. Search methods based on primary sequence struggle to accurately detect homology between sequences with less than 20% amino acid identity. Profile- and structure-based strategies extend sensitive search capabilities into this twilight zone of sequence similarity but require slow pre-processing steps. Recently, whole-protein and positional embeddings from deep neural networks have shown promise for providing sensitive sequence comparison and annotation at long evolutionary distances. Embeddings are generally faster to compute than profiles and predicted structures but still suffer several drawbacks related to the ability of whole-protein embeddings to discriminate domain-level homology, and the database size and search speed of methods using positional embeddings. In this work, we show that low-dimensionality positional embeddings can be used directly in speed-optimized local search algorithms. As a proof of concept, we use the ESM2 3B model to convert primary sequences directly into the 3Di alphabet or amino acid profiles and use these embeddings as input to the highly optimized Foldseek, HMMER3, and HH-suite search algorithms. Our results suggest that positional embeddings as small as a single byte can provide sufficient information for dramatically improved sensitivity over amino acid sequence searches without sacrificing search speed.",
+   "journalTitle": null
+  },
+  {
+   "title": "Fast protein structure searching using structure graph embeddings",
+   "doi": "10.1101/2022.11.28.518224",
+   "pmcid": null,
+   "id": "PPR576792",
+   "firstPublicationDate": "2022-11-28",
+   "authorString": "Greener JG, Jamali K.",
+   "abstractText": "Comparing and searching protein structures independent of primary sequence has proved useful for remote homology detection, function annotation and protein classification. Fast and accurate methods to search with structures will be essential to make use of the vast databases that have recently become available, in the same way that fast protein sequence searching underpins much of bioinformatics. We train a simple graph neural network using supervised contrastive learning to learn a low-dimensional embedding of protein structure. The method, called Progres, is available as software at  https://github.com/greener-group/progres and as a web server at  https://progres.mrc-lmb.cam.ac.uk . It has accuracy comparable to the best current methods and can search the AlphaFold database TED domains in a tenth of a second per query on CPU.",
+   "journalTitle": null
+  },
+  {
+   "title": "LucaPCycle: Illuminating microbial phosphorus cycling in deep-sea cold seep sediments using protein language models.",
+   "doi": "10.1038/s41467-025-60142-4",
+   "pmcid": "PMC12106651",
+   "id": "40419512",
+   "firstPublicationDate": "2025-05-26",
+   "authorString": "Zhang C, He Y, Wang J, Chen T, Baltar F, Hu M, Liao J, Xiao X, Li ZR, Dong X.",
+   "abstractText": "Phosphorus is essential for life and critically influences marine productivity. Despite geochemical evidence of active phosphorus cycling in deep-sea cold seeps, the microbial processes involved remain poorly understood. Traditional sequence-based searches often fail to detect proteins with remote homology. To address this, we developed a deep learning model, LucaPCycle, integrating raw sequences and contextual embeddings based on the protein language model ESM2-3B. LucaPCycle identified 5241 phosphorus-cycling protein families from global cold seep gene and genome catalogs, substantially enhancing our understanding of their diversity, ecology, and function. Among previously unannotated sequences, we discovered three alkaline phosphatase families that feature unique domain organizations and preserved enzymatic capabilities. These results highlight previously overlooked ecological importance of phosphorus cycling within cold seeps, corroborated by data from porewater geochemistry, metatranscriptomics, and metabolomics. We revealed a previously unrecognized diversity of archaea, including Asgardarchaeota, anaerobic methanotrophic archaea and Thermoproteota, which contribute to organic phosphorus mineralization and inorganic phosphorus solubilization through various mechanisms. Additionally, auxiliary metabolic genes of cold seep viruses primarily encode the PhoR-PhoB regulatory system and PhnCDE transporter, potentially enhancing their hosts' phosphorus utilization. Overall, LucaPCycle are capable of accessing previously 'hidden' sequence spaces for microbial phosphorus cycling and can be applied to various ecosystems.",
+   "journalTitle": null
+  },
+  {
+   "title": "Nearest neighbor search on embeddings rapidly identifies distant protein relations.",
+   "doi": "10.3389/fbinf.2022.1033775",
+   "pmcid": "PMC9714024",
+   "id": "36466147",
+   "firstPublicationDate": "2022-11-17",
+   "authorString": "Schütze K, Heinzinger M, Steinegger M, Rost B.",
+   "abstractText": "Since 1992, all state-of-the-art methods for fast and sensitive identification of evolutionary, structural, and functional relations between proteins (also referred to as \"homology detection\") use sequences and sequence-profiles (PSSMs). Protein Language Models (pLMs) generalize sequences, possibly capturing the same constraints as PSSMs, e.g., through embeddings. Here, we explored how to use such embeddings for nearest neighbor searches to identify relations between protein pairs with diverged sequences (remote homology detection for levels of <20% pairwise sequence identity, PIDE). While this approach excelled for proteins with single domains, we demonstrated the current challenges applying this to multi-domain proteins and presented some ideas how to overcome existing limitations, in principle. We observed that sufficiently challenging data set separations were crucial to provide deeply relevant insights into the behavior of nearest neighbor search when applied to the protein embedding space, and made all our methods readily available for others.",
+   "journalTitle": null
+  },
+  {
+   "title": "Nearest neighbor search on embeddings rapidly identifies distant protein relations",
+   "doi": "10.1101/2022.09.04.506527",
+   "pmcid": null,
+   "id": "PPR540048",
+   "firstPublicationDate": "2022-09-05",
+   "authorString": "Schütze K, Heinzinger M, Steinegger M, Rost B.",
+   "abstractText": "Since 1992, all state-of-the-art (SOTA) methods for fast and sensitive identification of evolutionary, structural, and functional relations between proteins (also referred to as “homology detection”) use sequences and sequence-profiles (PSSMs). Protein Language Models (pLMs) generalize sequences, possibly capturing the same constraints as PSSMs, e.g., through embeddings. Here, we explored how to use such embeddings for nearest neighbor searches to identify relations between protein pairs with diverged sequences (remote homology detection for levels of <20% pairwise sequence identity, PIDE). While this approach excelled for proteins with single domains, we demonstrated the current challenges applying this to multi-domain proteins and presented some ideas how to overcome existing limitations, in principle. We observed that sufficiently challenging data set separations were crucial to provide deeply relevant insights into the behavior of nearest neighbor search when applied to the protein embedding space, and made all our methods readily available for others.",
+   "journalTitle": null
+  },
+  {
+   "title": "Emergence of Biological Structural Discovery in General-Purpose Language Models",
+   "doi": "10.64898/2026.01.03.697478",
+   "pmcid": null,
+   "id": "PPR1228885",
+   "firstPublicationDate": "2026-01-07",
+   "authorString": "Wang L.",
+   "abstractText": "<h4>ABSTRACT</h4>  Large language models (LLMs) are evolving into engines for scientific discovery, yet the assumption that biological understanding requires domain-specific pre-training remains largely unchallenged. Here we report that general-purpose LLMs possess an emergent capability for biological structural discovery. Under strict, shortcut-controlled evaluation, a small-scale GPT-2 (124M) fine-tuned  solely on English paraphrase discrimination detects protein homology zero-shot at ROC-AUC 0.79 on a shortcut-controlled benchmark. Controls establish that the ability is conferred by  pre-training , not architecture: a randomly initialized GPT-2 is at chance (0.52). To exclude the possibility that public checkpoints were contaminated with biological data, we train our own GPT-2 from scratch on an English-only web corpus; it reproduces the transfer (0.76), proving the effect arises from linguistic pre-training alone. Network-based interpretability reveals a deep structural isomorphism: the discriminative signal localizes to deep layers (0.97 at layer 9), and attention analysis surfaces modality-agnostic “difference” operators. Scaling to massive instruction-tuned models further improves performance, including in the remote-homology “twilight zone”, which we report as an exploratory upper bound because those models’ training corpora are undisclosed. We formalize these tasks through the BioPAWS benchmark. Our controlled results—obtained entirely on models with known training data—establish that abstract logical structures distilled from human language constitute a genuine, if bounded, cognitive prior for decoding the syntax of biology.",
+   "journalTitle": null
+  },
+  {
+   "title": "Exploiting protein language model sequence representations for repeat detection",
+   "doi": "10.1101/2024.06.07.596093",
+   "pmcid": null,
+   "id": "PPR864395",
+   "firstPublicationDate": "2024-06-09",
+   "authorString": "Qiu K, Dunin-Horkawicz S, Lupas A.",
+   "abstractText": "Duplication is an essential evolutionary mechanism that operates at the scale of chromosomes, large chunks of DNA sequences, genes, protein domains, and shorter motifs. The study of duplication is central to understanding protein evolution, but the detection of repetitive sequence patterns is often challenging due to decreasing similarity between internal repeats resulting from long-term divergence. The most sensitive sequence-based repeat detection method, HHrepID, relies on the construction of multiple sequence alignments (MSAs) to enhance homology signals and thus facilitate the detection of very ancient duplications. However, such an alignment-based approach is slow and limits the ability to perform large-scale scans. Recent advances in protein representation learning have introduced sequence embeddings extracted from protein language models as a powerful and much faster alternative to MSAs. Protein sequence representations have been shown to be effective in homology detection, as exemplified by software such as our recently developed pLM-BLAST. In this study, we implement pLM-Repeat, a pipeline built upon pLM-BLAST, to identify repeats encoded in sequence embeddings. pLM-Repeat achieves comparable sensitivity to HHrepID in detecting the presence of repeats, while predicting many more repeat units and providing significantly better run times. We also trained an auxiliary neural network, DeepRepeat, to detect domains with patterns similar to well-characterized repeat folds to support rapid filtering. Using our newly developed tools, we scanned the AFDB90v4 database and identified a collection of novel and undescribed repeat domains.",
+   "journalTitle": null
+  },
+  {
+   "title": "Evolutionary profile enhancement improves protein function annotation for remote homologs",
+   "doi": "10.64898/2026.03.03.709280",
+   "pmcid": null,
+   "id": "PPR1221460",
+   "firstPublicationDate": "2026-03-04",
+   "authorString": "Dai S, Luo J, Luo Y.",
+   "abstractText": "Accurate annotation of protein function is essential for understanding biological processes, yet this remains challenging for proteins lacking characterized homologs or belonging to underrepresented functional classes. Although machine learning approaches have become the gold standard for automated function prediction, they often perform poorly on out-of-distribution samples with low sequence identity to training proteins with known annotations. We propose EPERep, an evolutionary input enhancement strategy that leverages the vast space of unannotated protein sequences to improve the prediction of the functions of underrepresented proteins. Our key insight is that, even if a query protein has insufficient similarity to annotated proteins for direct annotation transfer, a wider range of similar unannotated sequences can be identified to facilitate better representation learning. Inspired by profile-based sequence search methods, EPERep incorporates homologous sequences as contextual input to refine the representations of individual proteins from pre-trained protein language models, effectively constructing a pLM-based profile for each query protein. Across four major annotation benchmarks on EC numbers, structural domains, Pfam families, and Gene Ontology predictions, EPERep consistently outperforms strong ML and sequence-alignment baselines. Gains are most pronounced for proteins from rare functional classes, with few or no labeled homologs, and for sequences exhibiting remote homology to the training distribution. These results demonstrate that evolutionary input enhancement provides a principled and scalable strategy for improving protein function prediction, particularly in long-tail and low-identity regimes.",
+   "journalTitle": null
+  },
+  {
+   "title": "Foldclass and Merizo-search: scalable structural similarity search for single- and multi-domain proteins using geometric learning.",
+   "doi": "10.1093/bioinformatics/btaf277",
+   "pmcid": "PMC12122203",
+   "id": "40326701",
+   "firstPublicationDate": "2025-05-01",
+   "authorString": "Kandathil SM, Lau AM, Buchan DWA, Jones DT.",
+   "abstractText": "<h4>Motivation</h4>The availability of very large numbers of protein structures from accurate computational methods poses new challenges in storing, searching and detecting relationships between these structures. In particular, the new-found abundance of multi-domain structures in the AlphaFold structure database introduces challenges for traditional structure comparison methods.<h4>Results</h4>We address these challenges using a fast, embedding-based structure comparison method called Foldclass which detects structural similarity between protein domains. We demonstrate the accuracy of Foldclass embeddings for homology detection. In combination with a recently developed deep learning-based automatic domain segmentation tool Merizo, we develop Merizo-search, which first segments multi-domain query structures into domains, and then searches a Foldclass embedding database to determine the top matches for each constituent domain. Combining the ability of Merizo to accurately segment complete chains into domains, and Foldclass to embed and detect similar domains, the Merizo-search tool can be used to rapidly detect per-domain similarities for complete chains, taking as little as 2 min to search all 365 million domains from the Encyclopedia of Domains. We anticipate that these tools will enable many analyses using the wealth of predicted structural data now available.<h4>Availability and implementation</h4>Foldclass and Merizo-search are available at https://github.com/psipred/merizo_search. The version used in this publication is archived at https://doi.org/10.5281/zenodo.15120830. Merizo-search is also available on the PSIPRED web server at http://bioinf.cs.ucl.ac.uk/psipred.",
+   "journalTitle": null
+  },
+  {
+   "title": "Foldclass and Merizo-search: embedding-based deep learning tools for protein domain segmentation, fold recognition and comparison",
+   "doi": "10.1101/2024.03.25.586696",
+   "pmcid": null,
+   "id": "PPR830008",
+   "firstPublicationDate": "2024-03-29",
+   "authorString": "Kandathil SM, Lau AMC, Buchan DWA, Jones DT.",
+   "abstractText": "The availability of very large numbers of protein structures from accurate computational methods poses new challenges in storing, searching and detecting relationships between these structures. In particular, the new-found abundance of multi-domain structures in the AlphaFold structure database introduces challenges for traditional structure comparison methods. We address these challenges using a fast, embedding-based structure comparison method called Foldclass which detects structural similarity between protein domains. We demonstrate the accuracy of Foldclass embeddings for homology detection. In combination with a recently developed deep learning-based automatic domain segmentation tool Merizo, we develop Merizo-search, which first segments multi-domain query structures into domains, and then searches a Foldclass embedding database to determine the top matches for each constituent domain. Combining the ability of Merizo to accurately segment complete chains into domains, and Foldclass to embed and detect similar domains, Merizo-search can be used to detect per-domain similarities for complete chains. We anticipate that these tools will enable a number of analyses using the wealth of predicted structural data now available. Foldclass and Merizo-search are available at https://github.com/psipred/merizo_search. Merizo-search is also available on the PSIPRED web server at http://bioinf.cs.ucl.ac.uk/psipred.",
+   "journalTitle": null
+  },
+  {
+   "title": "Illuminating microbial phosphorus cycling in deep-sea cold seep sediments using protein language models",
+   "doi": "10.1101/2024.07.09.602434",
+   "pmcid": null,
+   "id": "PPR879023",
+   "firstPublicationDate": "2024-07-09",
+   "authorString": "Zhang C, He Y, Wang J, Chen T, Baltar F, Hu M, Liao J, Xiao X, Li Z, Dong X.",
+   "abstractText": "Phosphorus is essential for life and critically influences marine productivity. Despite geochemical evidence of active phosphorus cycling in deep-sea cold seep ecosystems, the microbial processes involved remain poorly understood. Traditional sequence-based searches often fail to detect proteins with remote homology. To address this, we developed a protein language model (PLM) named LucaPCycle that integrates sequence and structural information. This PLM-based approach identified 4,606 new phosphorus-cycling protein families based on the non-redundant gene and genome catalogs from global cold seeps, substantially enhancing our understanding of their diversity, ecology, and function. Among previously unannotated sequences, we discovered three novel alkaline phosphatase families (ALP1, ALP2 and ALP3) that feature unique domain organizations and preserved enzymatic capabilities. These results highlight previously overlooked ecological importance of phosphorus cycling within cold seeps, corroborated by data from porewater geochemistry, metatranscriptomics, and metabolomics. We identified a previously unrecognized diversity of archaea contributing to organic phosphorus mineralization and inorganic phosphorus solubilization through various mechanisms. This includes ecologically significant groups such as Asgardarchaeota, anaerobic methanotrophic archaea (ANME), and Thermoproteota. Additionally, viruses can enhance their hosts' (e.g., ANME) phosphorus utilization through the PhoR-PhoB regulatory system and PhnCDE transporter, indirectly influencing methane dynamics. Overall, our PLM-based functional predictions are capable of accessing previously 'hidden' sequence spaces for microbial phosphorus cycling, and can be applied to other various ecosystems.",
+   "journalTitle": null
+  },
+  {
+   "title": "Collectively encoding protein properties enriches protein language models.",
+   "doi": "10.1186/s12859-022-05031-z",
+   "pmcid": "PMC9641823",
+   "id": "36348281",
+   "firstPublicationDate": "2022-11-08",
+   "authorString": "An J, Weng X.",
+   "abstractText": "Pre-trained natural language processing models on a large natural language corpus can naturally transfer learned knowledge to protein domains by fine-tuning specific in-domain tasks. However, few studies focused on enriching such protein language models by jointly learning protein properties from strongly-correlated protein tasks. Here we elaborately designed a multi-task learning (MTL) architecture, aiming to decipher implicit structural and evolutionary information from three sequence-level classification tasks for protein family, superfamily and fold. Considering the co-existing contextual relevance between human words and protein language, we employed BERT, pre-trained on a large natural language corpus, as our backbone to handle protein sequences. More importantly, the encoded knowledge obtained in the MTL stage can be well transferred to more fine-grained downstream tasks of TAPE. Experiments on structure- or evolution-related applications demonstrate that our approach outperforms many state-of-the-art Transformer-based protein models, especially in remote homology detection.",
+   "journalTitle": null
+  },
+  {
+   "title": "TIPs-VF: An augmented vector-based representation for variable-length DNA fragments with sequence, length, and positional awareness",
+   "doi": "10.1101/2025.02.15.637782",
+   "pmcid": null,
+   "id": "PPR979138",
+   "firstPublicationDate": "2025-02-17",
+   "authorString": "De los Santos MI.",
+   "abstractText": "<h4>ABSTRACT</h4>  The ability to accurately encode and represent genetic sequences in machine learning process is critical for advancements in biotechnology, specifically in genetic engineering and synthetic biology. Traditional sequence encoding method face significant limitations in handling sequence variability, maintaining reading frame integrity, and preserving biologically relevant features. This preliminary study presents TIPs-VF (Translator-Interpreter Pre-seeding for Variable-length Fragments), a simple and efficient encoding framework designed to address some of the key challenges in representing genetic sequences for machine learning. The results showed that TIPs- VF enables a variable-length sequence representation that retains biological context while ensuring the alignment of encodings with codon boundary, making it particularly suited for modular genetic construction. TIPs-VF demonstrated superior performance in truncation and fragmentation analysis, sequence homology detection, domain assessment, and splice junction identification. Unlike conventional methods that require fixed-length inputs, TIPs-VF dynamically adapts to sequence length variations, preserving essential features such as domain similarities and sequence motifs. Additionally, TIPs-VF improves open reading frame recognition and enhances the identification of vector parts and plasmid elements by unifying sequence embeddings with the three possible open reading frame. Overall, TIPs-VF offers a robust, biologically meaningful encoding framework that overcomes the constraints of traditional sequence representations by incorporating sequence, length, and positional awareness. The TIPs-VF encoding infrastructure is available at  https://tips.logiacommunications.com .",
+   "journalTitle": null
+  },
+  {
+   "title": "TEMPROT: protein function annotation using transformers embeddings and homology search.",
+   "doi": "10.1186/s12859-023-05375-0",
+   "pmcid": "PMC10249241",
+   "id": "37291492",
+   "firstPublicationDate": "2023-06-08",
+   "authorString": "Oliveira GB, Pedrini H, Dias Z.",
+   "abstractText": "<h4>Background</h4>Although the development of sequencing technologies has provided a large number of protein sequences, the analysis of functions that each one plays is still difficult due to the efforts of laboratorial methods, making necessary the usage of computational methods to decrease this gap. As the main source of information available about proteins is their sequences, approaches that can use this information, such as classification based on the patterns of the amino acids and the inference based on sequence similarity using alignment tools, are able to predict a large collection of proteins. The methods available in the literature that use this type of feature can achieve good results, however, they present restrictions of protein length as input to their models. In this work, we present a new method, called TEMPROT, based on the fine-tuning and extraction of embeddings from an available architecture pre-trained on protein sequences. We also describe TEMPROT+, an ensemble between TEMPROT and BLASTp, a local alignment tool that analyzes sequence similarity, which improves the results of our former approach.<h4>Results</h4>The evaluation of our proposed classifiers with the literature approaches has been conducted on our dataset, which was derived from CAFA3 challenge database. Both TEMPROT and TEMPROT+ achieved competitive results on [Formula: see text], [Formula: see text], AuPRC and IAuPRC metrics on Biological Process (BP), Cellular Component (CC) and Molecular Function (MF) ontologies compared to state-of-the-art models, with the main results equal to 0.581, 0.692 and 0.662 of [Formula: see text] on BP, CC and MF, respectively.<h4>Conclusions</h4>The comparison with the literature showed that our model presented competitive results compared the state-of-the-art approaches considering the amino acid sequence pattern recognition and homology analysis. Our model also presented improvements related to the input size that the model can use to train compared to the literature methods.",
+   "journalTitle": null
+  },
+  {
+   "title": "Domainator, a flexible software suite for domain-based annotation and neighborhood analysis, identifies proteins involved in antiviral systems.",
+   "doi": "10.1093/nar/gkae1175",
+   "pmcid": "PMC11754643",
+   "id": "39657740",
+   "firstPublicationDate": "2025-01-01",
+   "authorString": "Johnson SR, Weigele PR, Fomenkov A, Ge A, Vincze A, Eaglesham JB, Roberts RJ, Sun Z.",
+   "abstractText": "The availability of large databases of biological sequences presents an opportunity for in-depth exploration of gene diversity and function. Bacterial defense systems are a rich source of diverse but difficult to annotate genes with biotechnological applications. In this work, we present Domainator, a flexible and modular software suite for domain-based gene neighborhood and protein search, extraction and clustering. We demonstrate the utility of Domainator through three examples related to bacterial defense systems. First, we cluster CRISPR-associated Rossman fold (CARF) containing proteins with difficult to annotate effector domains, classifying most of them as likely transcriptional regulators and a subset as likely RNases. Second, we extract and cluster P4-like phage satellite defense hotspots, identify an abundant variant of Lamassu defense systems and demonstrate its in vivo activity against several T-even phages. Third, we integrate a protein language model into Domainator and use it to identify restriction endonucleases with low similarity to known reference sequences, validating the activity of one example in vitro. Domainator is made available as an open-source package with detailed documentation and usage examples.",
+   "journalTitle": null
+  },
+  {
+   "title": "A Multimodal Protein Representation Framework for Quantifying Transferability Across Biochemical Downstream Tasks.",
+   "doi": "10.1002/advs.202301223",
+   "pmcid": "PMC10401162",
+   "id": "37249398",
+   "firstPublicationDate": "2023-05-30",
+   "authorString": "Hu F, Hu Y, Zhang W, Huang H, Pan Y, Yin P.",
+   "abstractText": "Proteins are the building blocks of life, carrying out fundamental functions in biology. In computational biology, an effective protein representation facilitates many important biological quantifications. Most existing protein representation methods are derived from self-supervised language models designed for text analysis. Proteins, however, are more than linear sequences of amino acids. Here, a multimodal deep learning framework for incorporating ≈1 million protein sequence, structure, and functional annotation (MASSA) is proposed. A multitask learning process with five specific pretraining objectives is presented to extract a fine-grained protein-domain feature. Through pretraining, multimodal protein representation achieves state-of-the-art performance in specific downstream tasks such as protein properties (stability and fluorescence), protein-protein interactions (shs27k/shs148k/string/skempi), and protein-ligand interactions (kinase, DUD-E), while achieving competitive results in secondary structure and remote homology tasks. Moreover, a novel optimal-transport-based metric with rich geometry awareness is introduced to quantify the dynamic transferability from the pretrained representation to the related downstream tasks, which provides a panoramic view of the step-by-step learning process. The pairwise distances between these downstream tasks are also calculated, and a strong correlation between the inter-task feature space distributions and adaptability is observed.",
+   "journalTitle": null
+  },
+  {
+   "title": "Domainator, a flexible software suite for domain-based annotation and neighborhood analysis, identifies proteins involved in antiviral systems",
+   "doi": "10.1101/2024.04.23.590562",
+   "pmcid": null,
+   "id": "PPR844336",
+   "firstPublicationDate": "2024-04-26",
+   "authorString": "Johnson SR, Weigele P, Fomenkov A, Ge A, Vincze A, Roberts RJ, Sun Z.",
+   "abstractText": "The availability of large databases of biological sequences presents an opportunity for in-depth exploration of gene diversity and function. Bacterial defense systems are a rich source of diverse, but difficult to annotate genes with biotechnological applications. In this work, we present Domainator, a flexible and modular software suite for domain-based gene neighborhood and protein search, extraction, and clustering. We demonstrate the utility of Domainator through three examples related to bacterial defense systems. First, we cluster CRISPR-associated Rossman fold (CARF) containing proteins with difficult to annotate effector domains, classifying most of them as likely transcriptional regulators and a subset as likely RNAses. Second, we extract and cluster P4-like phage satellite defense hotspots and identify an abundant system related to Lamassu phage defense systems. Third, we integrate a protein language model into Domainator and use it to identify restriction enzymes with low homology to known reference sequences, validating the activity of one example in-vitro. Domainator is made available as an open-source package with detailed documentation and usage examples.",
+   "journalTitle": null
+  }
+ ]
+}

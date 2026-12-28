@@ -1,0 +1,39 @@
+Protein language models complement, but do not
+replace, homology search for EC number prediction
+Xiaoyu Zhang
+
+California State University, San Marcos https://orcid.org/0000-0001-8332-2547
+Jose Reino Reloj
+California State University, San Marcos
+
+Research Article
+Keywords: enzyme function prediction, EC number, protein language models, protein structure, homology
+transfer, Foldseek, sparse autoencoders, benchmarking
+Posted Date: November 23rd, 2026
+DOI: https://doi.org/10.21203/rs.3.rs-11803377/v1
+License:   This work is licensed under a Creative Commons Attribution 4.0 International License.
+Read Full License
+Additional Declarations: The authors declare no competing interests.
+
+Protein language models complement, but do not
+replace, homology search for EC number prediction
+A controlled comparison of embedding, structure and homology methods, including
+published predictors
+Jose Reino Reloj, Xiaoyu Zhang*
+Department of Computer Science and Engineering,
+California State University San Marcos, San Marcos, CA 92096, USA
+*
+
+Correspondence: xiaoyu@csusm.edu
+
+Abstract
+Protein language model (PLM) embeddings and protein structure underpin most recent
+predictors of Enzyme Commission (EC) numbers, but they are rarely compared with homology
+transfer under identical conditions. We compared homology transfer by sequence (MMseqs2)
+and structure (Foldseek) search with classifiers on embeddings of seven PLMs, two of them
+structure-aware, on sparse-autoencoder (SAE) features and on a fine-tuned PLM, and with their
+combinations. We also re-ran seven published predictors (CLEAN, EnzHier, CLEAN-Contact,
+EnzymeHunter, MIL-BC+, MIL-CL+ and ESM2-BC). All methods used the same 227,360
+training enzymes and 5,242 EC numbers, were selected on a validation fold with at most
+50% identity to training, and were scored once on six public test sets (3,394 enzymes) by
+per-enzyme F1. Homology transf

@@ -1,0 +1,31 @@
+     group           method  Fhit   Fcov  Fmulti     W2  extraClusters
+      peak            joint  3394 0.8599  0.8826 0.9022            632
+      peak          no_pair  3393 0.8596  0.8798 0.8865            646
+      peak      no_residual  3391 0.8591  0.8793 0.8904            556
+      peak              C27  3379 0.8561  0.8597 0.8924            454
+      peak             peak  3385 0.8576  0.8647 0.9002            554
+      peak       unweighted  3386 0.8579  0.8619 0.8904            780
+      peak           shared  3386 0.8579  0.8737 0.8865            400
+      peak           global  3387 0.8581  0.8631 0.8865            786
+      peak         variable  3390 0.8589  0.8793 0.8904            427
+      peak           stable  3386 0.8579  0.8809 0.8943            408
+      peak         sameQ_FL  3393 0.8596  0.8809 0.9022            632
+      peak         sameQ_FF  3421 0.8667  0.8860 0.9061            632
+      peak     sameQ_Random  3397 0.8607  0.8753 0.8826            632
+      peak sameQ_center27FL  3406 0.8629  0.8826 0.9080            632
+prior_ESM2            joint  3354 0.8498  0.8675 0.8943            702
+prior_ESM2         sameQ_FL  3370 0.8538  0.8731 0.8963            702
+prior_ESM2         sameQ_FF  3400 0.8614  0.8793 0.9022            702
+prior_ESM2     sameQ_Random  3371 0.8541  0.8664 0.8787            702
+prior_ESM2 sameQ_center27FL  3389 0.8586  0.8798 0.8963            702
+      HH90            joint  3405 0.8627  0.8664 0.9002            304
+      HH90         sameQ_FL  3403 0.8622  0.8614 0.9002            304
+      HH90         sameQ_FF  3421 0.8667  0.8664 0.9080            304
+      HH90     sameQ_Random  3408 0.8634  0.8631 0.8845            304
+      HH90 sameQ_center27FL  3415 0.8652  0.8681 0.9061            304
+  center27            joint  3410 0.8639  0.8849 0.8943            644
+  center27         sameQ_FL  3406 0.8629  0.8826 0.8982            644
+  center27         sameQ_FF  3438 0.8710  0.8876 0.9002            644
+  center27     sameQ_Random  3420 0.8665  0.8804 0.8767            644
+  center27 sameQ_center27FL  3421 0.8667  0.8860 0.8982            644
+DONE all

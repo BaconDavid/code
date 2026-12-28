@@ -1,0 +1,1 @@
+{"title": "Res-Dom: predicting protein domain boundary from sequence using deep residual network and Bi-LSTM", "doi": "10.1093/bioadv/vbac060", "year": {"date-parts": [[2022, 9, 1]]}}

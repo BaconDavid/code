@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="343" viewBox="0 0 940 343" font-family="Arial, sans-serif" font-size="15" fill="#233e51">
+<rect width="940" height="343" fill="#f6fafb" rx="12"/>
+<text x="23" y="35" font-weight="700" text-anchor="start" fill="#233e51" font-size="20">SAE 自适应配额＋最远点，较 Repset-ID 的变化</text>
+<text x="916" y="35" font-weight="400" text-anchor="end" fill="#5f7480" font-size="14">单位为百分点，横线为 95% 区间</text>
+<text x="23" y="114" font-weight="400" text-anchor="start" fill="#233e51" font-size="15">全部代表</text>
+<text x="23" y="168" font-weight="400" text-anchor="start" fill="#233e51" font-size="15">只看已知家族</text>
+<text x="23" y="222" font-weight="400" text-anchor="start" fill="#233e51" font-size="15">再排除同一家族</text>
+<text x="23" y="276" font-weight="400" text-anchor="start" fill="#233e51" font-size="15">再限定一致性低于 20%</text>
+<text x="353" y="73" font-weight="700" text-anchor="middle" fill="#006d68" font-size="17">Precision@5</text>
+<path d="M208 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="208" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">-4</text>
+<path d="M272 85 V292" stroke="#708891" stroke-width="1.25"/>
+<text x="272" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">0</text>
+<path d="M336 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="336" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">4</text>
+<path d="M400 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="400" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">8</text>
+<path d="M464 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="464" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">12</text>
+<path d="M351.36413245033106 109 H456.2910672109864 M351.36413245033106 104 v10 M456.2910672109864 104 v10" stroke="#006d68" stroke-width="2.2"/><circle cx="402.28173913043474" cy="109" r="5.5" fill="#006d68"/>
+<text x="540" y="114" font-weight="700" text-anchor="end" fill="#006d68" font-size="15">+8.14</text>
+<path d="M342.5576528859885 163 H439.4800794476496 M342.5576528859885 158 v10 M439.4800794476496 158 v10" stroke="#006d68" stroke-width="2.2"/><circle cx="390.8730434782608" cy="163" r="5.5" fill="#006d68"/>
+<text x="540" y="168" font-weight="700" text-anchor="end" fill="#006d68" font-size="15">+7.43</text>
+<path d="M265.3727244866688 217 H320.3112278581059 M265.3727244866688 212 v10 M320.3112278581059 212 v10" stroke="#006d68" stroke-width="2.2"/><circle cx="293.4260869565216" cy="217" r="5.5" fill="#006d68"/>
+<text x="540" y="222" font-weight="700" text-anchor="end" fill="#006d68" font-size="15">+1.34</text>
+<path d="M217.2946183154352 271 H275.515285929632 M217.2946183154352 266 v10 M275.515285929632 266 v10" stroke="#006d68" stroke-width="2.2"/><circle cx="247.56869565217391" cy="271" r="5.5" fill="#006d68"/>
+<text x="540" y="276" font-weight="700" text-anchor="end" fill="#006d68" font-size="15">-1.53</text>
+<text x="719" y="73" font-weight="700" text-anchor="middle" fill="#914318" font-size="17">Recall@5</text>
+<path d="M574 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="574" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">-4</text>
+<path d="M638 85 V292" stroke="#708891" stroke-width="1.25"/>
+<text x="638" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">0</text>
+<path d="M702 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="702" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">4</text>
+<path d="M766 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="766" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">8</text>
+<path d="M830 85 V292" stroke="#dfe9ed" stroke-width="1.25"/>
+<text x="830" y="316" font-weight="400" text-anchor="middle" fill="#53717a" font-size="14">12</text>
+<path d="M679.1906714358988 109 H745.583039567511 M679.1906714358988 104 v10 M745.583039567511 104 v10" stroke="#914318" stroke-width="2.2"/><circle cx="710.448284616284" cy="109" r="5.5" fill="#914318"/>
+<text x="906" y="114" font-weight="700" text-anchor="end" fill="#914318" font-size="15">+4.53</text>
+<path d="M679.7550100544672 163 H777.3028381084764 M679.7550100544672 158 v10 M777.3028381084764 158 v10" stroke="#914318" stroke-width="2.2"/><circle cx="722.7280810120499" cy="163" r="5.5" fill="#914318"/>
+<text x="906" y="168" font-weight="700" text-anchor="end" fill="#914318" font-size="15">+5.30</text>
+<path d="M641.6797340256948 217 H686.2255957425074 M641.6797340256948 212 v10 M686.2255957425074 212 v10" stroke="#914318" stroke-width="2.2"/><circle cx="663.2836211675294" cy="217" r="5.5" fill="#914318"/>
+<text x="906" y="222" font-weight="700" text-anchor="end" fill="#914318" font-size="15">+1.58</text>
+<path d="M628.317343865106 271 H672.5824885614836 M628.317343865106 266 v10 M672.5824885614836 266 v10" stroke="#914318" stroke-width="2.2"/><circle cx="650.25743669188" cy="271" r="5.5" fill="#914318"/>
+<text x="906" y="276" font-weight="700" text-anchor="end" fill="#914318" font-size="15">+0.77</text>
+</svg>

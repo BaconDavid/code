@@ -1,0 +1,1 @@
+{"title": "DPFunc: accurately predicting protein function via deep learning with domain-guided structure information", "doi": "10.1038/s41467-024-54816-8", "year": {"date-parts": [[2025, 1, 2]]}}

@@ -1,0 +1,1 @@
+{"title": "FUpred: detecting protein domains through deep-learning-based contact map prediction", "doi": "10.1093/bioinformatics/btaa217", "year": {"date-parts": [[2020, 3, 30]]}}

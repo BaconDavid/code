@@ -1,0 +1,67 @@
+bioRxiv preprint doi: https://doi.org/10.64898/2026.05.12.724593; this version posted May 14, 2026. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
+made available under a CC-BY 4.0 International license.
+
+2
+
+Structure tokens sharpen the feature vocabulary
+of protein language models
+
+3
+
+Jacob L Steenwyk1*
+
+1
+
+4
+5
+
+1*
+
+Department of Molecular and Cell Biology, University of California,
+Berkeley, Berkeley, 94720, California, USA.
+
+6
+
+Corresponding author(s). E-mail(s): jlsteenwyk@berkeley.edu;
+
+7
+
+Abstract
+
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+28
+29
+30
+
+Protein language models predict structure and function from amino acid
+sequences, but the internal computations that produce these predictions remain
+opaque. We applied sparse autoencoders to ESM-2 (650M parameters, sequenceonly) and ESM-3 (1.4B parameters, multimodal) and found that 78% of learned
+features converge between the two architectures (permutation null: 14.2%, p
+< 0.001). These convergent features account for nearly all functional knowledge encoded by the models (functional site AUROC 0.925 versus 0.661 for
+architecture-unique features). Structure tokens in ESM-3 do not create a new
+feature vocabulary. Instead, the 15.2% of features most activated by structure
+tokens are more convergent with sequence-only ESM-2 than structure-invariant
+features are (r = 0.54 versus 0.45) and carry richer biological annotation (134 versus 29 enriched GO terms). Attention analysis identified a single geometric head
+(L0H7) as the bottleneck through which structural information enters the network; ablating this head alone changed secondary structure predictions at 40%
+of residues, while ablating random layer-0 heads altered fewer than 17%. Steering vectors, attribution patching, 

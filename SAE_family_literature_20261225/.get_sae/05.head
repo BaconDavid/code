@@ -1,0 +1,24 @@
+bioRxiv preprint doi: https://doi.org/10.1101/2025.08.22.671739; this version posted August 28, 2025. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made
+available under a CC-BY-NC 4.0 International license.
+
+Mechanistic evidence that motif-gated domain
+recognition drives contact prediction in protein
+language models
+
+Jatin Nainani1 , Bryn Marie Reimer1 , Connor Watts2 , David Jensen1 , Anna G. Green1
+1
+Manning College of Information and Computer Sciences,
+University of Massachusetts, Amherst
+2
+Queen Mary University of London
+{jnainani,breimer,jensen,annagreen}@umass.edu, c.watts@qmul.ac.uk
+
+Abstract
+Protein language models (pLMs) achieve state-of-the-art performance on protein structure and function prediction tasks, yet their internal computations remain opaque. Sparse autoencoders (SAEs) have been used to recover sparse
+features, called latents, from pLM layer representations, whose activations correlate with known biological concepts. However, prior work has not established
+which model concepts are causally necessary for pLM performance on downstream tasks. Here, we adapt causal activation patching to the pLM setting and
+perform it in SAE latent space to extract the minimal circuit responsible for accuracy in a contact prediction task for two case study proteins. We observe
+that preserving only a tiny fraction of latent–token pairs (0.022% and 0.015%)
+is sufficient to retain contact prediction accuracy in a residue unmasking experiment. Our circuit indicates a two-step computation in which early-layer motif detectors respond to short local sequence patterns, gating mid-to-late domain
+detectors which are selective for protein domains and families. Path-level ablations confirm the causal dependence of domain latents on upstream motif 

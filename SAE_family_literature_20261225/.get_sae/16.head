@@ -1,0 +1,36 @@
+ProtSAE: Disentangling and Interpreting Protein Language Models via
+Semantically-Guided Sparse Autoencoders
+Xiangyu Liu1 , Haodi Lei1 , Yi Liu1 , Yang Liu1 , Wei Hu1,2, *
+
+arXiv:2509.05309v2 [q-bio.QM] 19 Jan 2026
+
+1
+
+State Key Laboratory for Novel Software Technology, Nanjing University, China
+2
+National Institute of Healthcare Data Science, Nanjing University, China
+{xyl.nju, haodilei, yiliu07.nju, yliu20.nju}.nju@gmail.com, whu@nju.edu.cn
+
+Abstract
+Sparse Autoencoder (SAE) has emerged as a powerful tool
+for mechanistic interpretability of large language models. Recent works apply SAE to protein language models (PLMs),
+aiming to extract and analyze biologically meaningful features from their latent spaces. However, SAE suffers from
+semantic entanglement, where individual neurons often mix
+multiple nonlinear concepts, making it difficult to reliably
+interpret or manipulate model behaviors. In this paper, we
+propose a semantically-guided SAE, called ProtSAE. Unlike existing SAE which requires annotation datasets to filter and interpret activations, we guide semantic disentanglement during training using both annotation datasets and
+domain knowledge to mitigate the effects of entangled attributes. We design interpretability experiments showing that
+ProtSAE learns more biologically relevant and interpretable
+hidden features compared to previous methods. Performance
+analyses further demonstrate that ProtSAE maintains high reconstruction fidelity while achieving better results in interpretable probing. We also show the potential of ProtSAE in
+steering PLMs for downstream generation tasks.
+
+1
+
+Introduction
+
+In recent years, protein language models (PLMs) (Lin et al.
+2023a; Nijkamp et al. 2023) have developed rapidly and
+been widely applied to downstream tasks including protein
+function prediction (Lin et al. 2024), structural modeling
+(Lin et al. 2023b), and protein design

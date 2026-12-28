@@ -1,0 +1,4 @@
+all method    k  Fhit   Fcov     W2  SFacc  familyAcc      lo     hi
+  HH90 6107  3482 0.8822 0.8982 0.9967     0.9249     NaN    NaN
+HH+PLM 6107  3486 0.8832 0.8943 0.9978     0.9275 -0.0054 0.0074
+all macroGuard-HH90 0.042533238915168706 [0.03019914 0.05596227] 98 13 385

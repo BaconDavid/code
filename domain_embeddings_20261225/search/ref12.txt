@@ -1,0 +1,1 @@
+{"title": "Protein sequence domain annotation using a language model", "doi": "10.1371/journal.pcbi.1014969", "year": {"date-parts": [[2026, 11, 25]]}}

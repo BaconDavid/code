@@ -1,0 +1,1 @@
+{"title": "Zero-shot segmentation using embeddings from a protein language model identifies functional regions in the human proteome", "doi": "10.1371/journal.pcbi.1012929", "year": {"date-parts": [[2025, 11, 11]]}}

@@ -1,0 +1,187 @@
+{
+ "query": "(TITLE_ABS:\"sparse autoencoder\" OR TITLE_ABS:\"sparse autoencoders\" OR TITLE_ABS:\"SAE features\" OR TITLE_ABS:\"InterPLM\") AND (TITLE_ABS:protein* OR TITLE_ABS:ESM* OR TITLE_ABS:antibody OR TITLE_ABS:PFAM)",
+ "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22sparse+autoencoder%22+OR+TITLE_ABS%3A%22sparse+autoencoders%22+OR+TITLE_ABS%3A%22SAE+features%22+OR+TITLE_ABS%3A%22InterPLM%22%29+AND+%28TITLE_ABS%3Aprotein%2A+OR+TITLE_ABS%3AESM%2A+OR+TITLE_ABS%3Aantibody+OR+TITLE_ABS%3APFAM%29%29+AND+FIRST_PDATE%3A%5B2024-01-01+TO+2026-12-25%5D&format=json&pageSize=1000&resultType=core",
+ "count": 36,
+ "results": [
+  [
+   "Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins",
+   "10.64898/2026.08.20.746077",
+   "2026-08-21"
+  ],
+  [
+   "Interpretable Antimicrobial Peptide Activity Prediction for E. Coli Using Contrastive Regression and Sparse Autoencoders",
+   "10.64898/2026.12.15.774244",
+   "2026-12-16"
+  ],
+  [
+   "Evo 2 predicts cardiomyopathy-associated variants and their effects on protein structure using sparse autoencoders",
+   null,
+   "2026-12-01"
+  ],
+  [
+   "Discovery of microbial intergenic features with genomic language modeling and multimodal search",
+   "10.64898/2026.09.15.751765",
+   "2026-09-17"
+  ],
+  [
+   "Protein language models complement, but do not replace, homology search for EC number prediction",
+   "10.21203/rs.3.rs-11803377/v1",
+   "2026-11-23"
+  ],
+  [
+   "Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints",
+   "10.64898/2026.09.27.754758",
+   "2026-10-02"
+  ],
+  [
+   "Mechanistic interpretability of antibody language models using sparse autoencoders.",
+   "10.1093/bioinformatics/btag923",
+   "2026-11-01"
+  ],
+  [
+   "InterPLM: discovering interpretable features in protein language models via sparse autoencoders.",
+   "10.1038/s41592-025-02836-7",
+   "2025-09-29"
+  ],
+  [
+   "Mechanistic Interpretability for Protein Language Models: A Validation Framework",
+   "10.64898/2026.05.29.727021",
+   "2026-06-02"
+  ],
+  [
+   "Uncovering Features of ProteinMPNN with Sparse Autoencoders",
+   "10.64898/2026.11.09.765161",
+   "2026-11-11"
+  ],
+  [
+   "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+   "10.64898/2026.03.04.709491",
+   "2026-03-06"
+  ],
+  [
+   "From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",
+   "10.1101/2025.02.06.636901",
+   "2025-02-08"
+  ],
+  [
+   "InterPLM: Discovering Interpretable Features in Protein Language Models via Sparse Autoencoders",
+   "10.1101/2024.11.14.623630",
+   "2024-11-15"
+  ],
+  [
+   "ESAE-SDA: ensemble sparse autoencoder framework for epigenomics-informed snoRNA-disease associations prediction.",
+   "10.1186/s12859-025-06290-2",
+   "2025-10-31"
+  ],
+  [
+   "Compositional and interpretable representation of histology using AI foundation models and sparse autoencoders",
+   "10.64898/2026.06.03.725182",
+   "2026-06-06"
+  ],
+  [
+   "Interpretable determinants of protein thermostability in protein design and foundation models",
+   "10.64898/2026.12.11.773404",
+   "2026-12-14"
+  ],
+  [
+   "VFUSE: Virulent Feature Understanding with Sparse autoEncoders",
+   "10.64898/2026.06.08.730928",
+   "2026-06-11"
+  ],
+  [
+   "Towards functional annotation with latent protein language model features",
+   "10.1101/2025.10.02.680154",
+   "2025-10-04"
+  ],
+  [
+   "Curated annotations locate biological concepts in protein language models from layers to neurons",
+   "10.64898/2026.11.19.767884",
+   "2026-11-20"
+  ],
+  [
+   "Decoding Conserved and Tissue-Specific Cellular Stress Programs from Single-Cell Foundation Models Using Sparse Autoencoders",
+   "10.14293/pr2199.003483.v1",
+   "2026-04-28"
+  ],
+  [
+   "Towards Sparse Causal Features for Zero-shot Mutation Effect Prediction in a Protein Language Model",
+   "10.64898/2026.08.28.747907",
+   "2026-09-03"
+  ],
+  [
+   "Capsid-specialized protein language models reveal higher-order viral architecture from sequence",
+   "10.64898/2026.09.06.749605",
+   "2026-09-07"
+  ],
+  [
+   "Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction.",
+   "10.1093/bioinformatics/btag685",
+   "2026-10-01"
+  ],
+  [
+   "Unsupervised discovery of functional sequence patterns from protein language model with MotifAE.",
+   "10.1038/s41467-026-77333-2",
+   "2026-09-02"
+  ],
+  [
+   "Sparse autoencoders reveal organized biological knowledge but minimal regulatory logic in single-cell foundation models: a comparative atlas of Geneformer and scGPT",
+   "10.21203/rs.3.rs-9082479/v1",
+   "2026-03-25"
+  ],
+  [
+   "Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models",
+   "10.64898/2026.05.12.724472",
+   "2026-05-15"
+  ],
+  [
+   "Structure tokens sharpen the feature vocabulary of protein language models",
+   "10.64898/2026.05.12.724593",
+   "2026-05-14"
+  ],
+  [
+   "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
+   "10.1073/pnas.2506316122",
+   "2025-08-19"
+  ],
+  [
+   "MolX: A Geometric Foundation Model for Protein-Ligand Modelling",
+   "10.64898/2026.02.26.708362",
+   "2026-03-01"
+  ],
+  [
+   "Evo 2 Predicts Cardiomyopathy-Associated Variants and Elucidates Their Underlying Mechanisms",
+   "10.64898/2026.05.15.725304",
+   "2026-05-17"
+  ],
+  [
+   "Mechanistic Interpretability of Fine-Tuned Protein Language Models for Nanobody Thermostability Prediction",
+   "10.64898/2025.12.22.695878",
+   "2025-12-24"
+  ],
+  [
+   "Generating Hybrid Proteins with the MSA-Transformer",
+   "10.1101/2025.11.20.689447",
+   "2025-11-20"
+  ],
+  [
+   "Proteins need extra attention: improving the predictive power of protein language models on mutational datasets with hint tokens.",
+   "10.1093/nargab/lqaf128",
+   "2025-09-26"
+  ],
+  [
+   "MotifAE Reveals Functional Sequence Patterns from Protein Language Model: Unsupervised Discovery and Interpretability Analysis",
+   "10.1101/2025.11.04.686576",
+   "2025-11-05"
+  ],
+  [
+   "GOLF: A Generative AI Framework for Pathogenicity Prediction of Myocilin OLF Variants",
+   "10.1101/2025.06.17.660210",
+   "2025-06-24"
+  ],
+  [
+   "Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models",
+   "10.1101/2025.08.22.671739",
+   "2025-08-28"
+  ]
+ ]
+}
